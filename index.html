@@ -155,44 +155,52 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 /* v2.1 미니 가격표 — 쇼룸 미니멀 (기본) */
 .msheet.ms-min{border-radius:18px}
-.ms-min .ms-top{background:transparent;color:var(--sh-ink);padding:14px 16px 11px;border-bottom:2px solid var(--sh-ink);gap:10px}
-.ms-min .ms-logo{width:32px;height:32px;border-radius:9px;background:var(--sh-ink);color:#fff;font-size:15.5px}
+.ms-min .ms-top{background:transparent;color:var(--sh-ink);padding:14px 16px 10px;border-top:3px solid var(--sh-accent);border-bottom:1px solid #1E293B;gap:10px}
+.ms-min .ms-logo{width:30px;height:30px;border-radius:6px;background:var(--sh-ink);color:#fff;font-size:14.5px}
 .ms-min .ms-logo img{width:100%;height:100%;object-fit:contain;display:block}
-.ms-min .ms-title b{font-size:14.5px;letter-spacing:-0.04em;color:var(--sh-ink)}
-.ms-min .ms-title span{font-size:8.5px;color:var(--muted-2);letter-spacing:.05em;font-weight:700;margin-top:2px}
-.ms-min .ms-stamp{font-size:8px;font-weight:800;border:1px solid var(--sh-ink);border-radius:6px;padding:4px 8px;background:var(--sh-tint);color:var(--sh-ink)}
-.ms-min .ms-body{padding:12px 16px 13px}
-.ms-min .ms-model{font-size:20px;letter-spacing:-0.045em;margin-top:8px;line-height:1.16;white-space:normal}
-.ms-min .ms-specs{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px;white-space:normal;overflow:visible}
-.ms-min .ms-specs span{background:#F3F5F9;border-radius:99px;padding:3px 8px;font-size:9px;font-weight:700;color:#4A5D75;white-space:nowrap}
-.ms-min .ms-total{margin-top:11px;background:linear-gradient(150deg,#fff 0%,var(--sh-t1) 46%,var(--sh-t2) 100%);border:1px solid var(--sh-tb);border-radius:14px;padding:11px 13px 11px 15px;position:relative;overflow:hidden}
-.ms-min .ms-total::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--sh-ink)}
-.ms-min .ms-total > *{position:relative;z-index:1}
-.ms-min .ms-total-top{display:flex;justify-content:space-between;align-items:center;gap:5px;flex-wrap:wrap}
-.ms-min .ms-badges{display:flex;gap:4px;flex-wrap:wrap}
-.ms-min .ms-badge-soft{background:var(--sh-ink);color:#fff;font-size:8.8px;font-weight:800;padding:3px 8px;border-radius:99px;line-height:1.15;white-space:nowrap}
-.ms-min .ms-badge-line{background:#fff;color:var(--sh-accent-d);border:1px solid var(--sh-tint-b);font-size:8.3px;font-weight:800;padding:2.5px 7px;border-radius:99px;line-height:1.15;white-space:nowrap}
-.ms-min .ms-tax-pill{font-style:normal;font-size:8.3px;font-weight:800;color:var(--sh-ink);background:#fff;border:1px solid var(--sh-tb);padding:3px 7px;border-radius:99px;white-space:nowrap;margin-left:auto}
-.ms-min .ms-total-amt{margin-top:6px}
-.ms-min .ms-total-amt b{font-size:31px;letter-spacing:-0.055em}
-.ms-min .ms-total-amt i{font-size:14px}
-.ms-min .ms-total-kr{margin-top:3px;font-size:9.5px;color:#54677F}
-.ms-min .ms-total-assure{margin-top:7px;padding-top:6px;border-top:1px solid var(--sh-tint-b);font-size:8.6px;font-weight:600;color:#44586F;line-height:1.45;letter-spacing:-0.02em}
-.ms-min .ms-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:10px;border:1px solid #E7EBF2;border-radius:10px;overflow:hidden;background:#F8FAFC}
-.ms-min .ms-gitem{display:flex;align-items:center;gap:5px;padding:6px 8px;border-top:1px solid #E7EBF2;font-size:9.2px;min-width:0}
+.ms-min .ms-title b{font-size:14px;font-weight:700;letter-spacing:-0.03em;color:var(--sh-ink)}
+.ms-min .ms-title span{font-size:8px;color:#7C8CA2;letter-spacing:.12em;font-weight:600;margin-top:2px}
+.ms-min .ms-stamp{font-size:8.4px;font-weight:700;border:0;border-radius:0;padding:0;background:transparent;color:var(--sh-ink);letter-spacing:.14em}
+.ms-min .ms-body{padding:13px 16px 14px}
+.ms-min .ms-vtop{gap:8px}
+.ms-min .ms-plate{font-size:12px;border:1px solid #CBD5E1;border-radius:3px;padding:2px 7px;color:#334155}
+.ms-min .ms-deal{font-size:9.6px;font-weight:700;color:var(--sh-accent-d);background:transparent;border:0;border-left:1px solid #E2E8F0;border-radius:0;padding:0 0 0 8px}
+.ms-min .ms-model{font-size:18px;font-weight:700;letter-spacing:-0.03em;margin-top:9px;line-height:1.2;white-space:normal}
+.ms-min .ms-specs{display:flex;flex-wrap:wrap;gap:0;margin-top:7px;white-space:normal;overflow:visible}
+.ms-min .ms-specs span{background:transparent;border-radius:0;padding:0;font-size:9px;font-weight:600;color:#475569;white-space:nowrap}
+.ms-min .ms-specs span + span::before{content:"·";margin:0 5px;color:#94A3B8}
+.ms-min .ms-total{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"top top" "kr amount" "assure assure";align-items:start;column-gap:10px;background:#FFFFFF;border:0;border-top:1px solid #1E293B;border-bottom:1px solid #E2E8F0;border-radius:0;padding:9px 0 10px;position:static;overflow:visible}
+.ms-min .ms-total::before{display:none}
+.ms-min .ms-total > *{position:static;z-index:auto}
+.ms-min .ms-total-top{grid-area:top;display:flex;justify-content:space-between;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:6px}
+.ms-min .ms-badges{display:flex;align-items:center;gap:0;flex-wrap:wrap}
+.ms-min .ms-badge-soft{background:transparent;color:var(--sh-accent-d);font-size:8.8px;font-weight:700;letter-spacing:.02em;padding:0;border-radius:0;line-height:1.25;white-space:nowrap}
+.ms-min .ms-badge-line{background:transparent;color:#64748B;border:0;font-size:8.6px;font-weight:600;letter-spacing:.02em;padding:0;border-radius:0;line-height:1.25;white-space:nowrap}
+.ms-min .ms-badge-line::before{content:"·";margin:0 6px;color:#94A3B8;font-weight:700}
+.ms-min .ms-tax-pill{font-style:normal;font-size:8.4px;font-weight:600;letter-spacing:.02em;color:#64748B;background:transparent;border:0;padding:0;border-radius:0;line-height:1.25;white-space:nowrap;margin-left:auto}
+.ms-min .ms-total-amt{grid-area:amount;align-self:end;justify-content:flex-end;margin:0;gap:2px;line-height:1}
+.ms-min .ms-total-amt b{font-size:25px;font-weight:700;letter-spacing:-0.03em}
+.ms-min .ms-total-amt i{font-size:12.5px;font-weight:600;color:#64748B}
+.ms-min .ms-total-kr{grid-area:kr;align-self:start;margin:0;font-size:9.6px;font-weight:600;color:#334155;line-height:1.35}
+.ms-min .ms-total-assure{grid-area:assure;margin:7px 0 0;padding:0;border-top:0;font-size:8.2px;font-weight:500;color:#64748B;line-height:1.45;letter-spacing:-0.01em}
+.ms-min .ms-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:12px;border:0;border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;border-radius:0;overflow:visible;background:#fff}
+.ms-min .ms-gitem{display:flex;align-items:center;gap:5px;padding:6px 8px 6px 0;border-top:1px solid #EEF2F7;font-size:9.2px;min-width:0}
 .ms-min .ms-gitem:nth-child(-n+2){border-top:0}
-.ms-min .ms-gitem:nth-child(2n){border-left:1px solid #E7EBF2}
-.ms-min .ms-gitem .c{width:15px;height:15px;border-radius:4px;background:#E7EDF6;color:#4F627B;font-weight:800;font-size:8px;display:inline-flex;align-items:center;justify-content:center;flex:none}
-.ms-min .ms-gitem .n{flex:1;min-width:0;color:#2A3B52;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
-.ms-min .ms-gitem .n small{display:block;font-size:7.4px;font-weight:600;color:#8291A6;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ms-min .ms-gitem b{font-variant-numeric:tabular-nums;color:var(--sh-ink);font-weight:800;white-space:nowrap;font-size:9.2px}
-.ms-min .ms-gitem b.zero{color:#8A98AC}
+.ms-min .ms-gitem:nth-child(2n){border-left:1px solid #EEF2F7;padding-left:8px;padding-right:8px}
+.ms-min .ms-gitem .c{width:15px;height:15px;border-radius:3px;background:#F8FAFC;border:1px solid #E2E8F0;color:#64748B;font-weight:600;font-size:7.6px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ms-min .ms-gitem .n{flex:1;min-width:0;color:#475569;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
+.ms-min .ms-gitem .n small{display:block;font-size:7.4px;font-weight:500;color:#64748B;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms-min .ms-gitem b{font-variant-numeric:tabular-nums;color:#475569;font-weight:500;white-space:nowrap;font-size:9.2px}
+.ms-min .ms-gitem b.zero{color:#64748B}
 .ms-min .ms-gwide{grid-column:1 / -1;border-left:0 !important}
-.ms-min .ms-gsum{grid-column:1 / -1;border-left:0 !important;background:var(--sh-sum);border-top:1px solid var(--sh-sumb)}
-.ms-min .ms-gsum .n{font-weight:800;color:var(--sh-ink)}
-.ms-min .ms-gsum b{font-size:10px}
-.ms-min .ms-bottom{margin-top:11px}
-.ms-min .ms-legal{margin-top:9px;padding-top:7px;font-size:8px;line-height:1.45;color:#6B7B92}
+.ms-min .ms-gsum{grid-column:1 / -1;border-left:0 !important;background:transparent;border-top:1px solid #E2E8F0;padding:6px 0}
+.ms-min .ms-gsum .n{font-weight:600;color:#475569}
+.ms-min .ms-gsum b{font-size:9.6px;font-weight:600;color:#475569}
+.ms-min .ms-bottom{margin-top:12px}
+.ms-min .ms-company b{font-size:12.5px;font-weight:700}
+.ms-min .ms-company em{background:transparent;border:0;padding:0;border-radius:0;color:var(--ok);font-size:9px;font-weight:600;margin-top:5px}
+.ms-min .ms-qr{border:1px solid #E2E8F0;border-radius:4px}
+.ms-min .ms-legal{margin-top:10px;padding-top:8px;border-top:1px solid #E2E8F0;font-size:8px;line-height:1.45;color:#64748B}
 
 /* 공통 섹션 */
 .section{padding:74px 0}
@@ -617,104 +625,113 @@ button.lint-item:hover{filter:brightness(.975)}
 .sheet.landscape .sh-qr-box{width:22mm; height:22mm}
 .sheet.landscape .sh-foot{margin-top:3mm}
 
-/* ============ v2.1 쇼룸 미니멀 표지 (style-minimal) ============ */
+/* ============ v2.1/v2.4 쇼룸 미니멀 표지 (style-minimal) — 에디토리얼 쇼룸 비율 ============ */
 .sh-brand,.sh-soft-badges,.sh-total-assure,.th-min{display:none}
-.sheet.style-minimal{padding:10mm 10mm 7.5mm;letter-spacing:-0.03em}
-.sheet.style-minimal .sh-top{background:transparent;color:var(--sh-ink);padding:0 0 3mm;gap:3.2mm;border-bottom:0.45mm solid var(--sh-ink);border-radius:0;overflow:visible;align-items:center}
+.sheet.style-minimal{padding:9.5mm 10mm 7.5mm;letter-spacing:-0.03em;background:#FFFFFF}
+/* 마스트헤드 — 상단 얇은 악센트 선 + 1px 헤어라인, 로고·상사명만 남긴 잡지형 헤더 */
+.sheet.style-minimal .sh-top{background:transparent;color:var(--sh-ink);padding:3.4mm 0 2.9mm;gap:3.2mm;border-top:0.5mm solid var(--sh-accent);border-bottom:1px solid #1E293B;border-radius:0;overflow:visible;align-items:center}
 .sheet.style-minimal .sh-top::after{display:none}
-.sheet.style-minimal .sh-logo{width:12.6mm;height:12.6mm;border-radius:2.8mm;background:var(--sh-ink);color:#fff;font-size:17pt;border:0.3mm solid var(--sh-ink)}
-.sheet.style-minimal .sh-logo.has-logo{background:#fff;border-color:var(--line-d);padding:1.4mm}
+.sheet.style-minimal .sh-logo{width:11.6mm;height:11.6mm;border-radius:2.2mm;background:var(--sh-ink);color:#fff;font-size:15.5pt;border:0}
+.sheet.style-minimal .sh-logo.has-logo{background:#fff;border:1px solid #E2E8F0;padding:1.4mm}
 .sheet.style-minimal .sh-title{display:flex;flex-direction:column;justify-content:center}
 .sheet.style-minimal .sh-kicker{display:none}
-.sheet.style-minimal .sh-title h1{font-size:6.9pt;font-weight:700;letter-spacing:.09em;color:#8493A8;line-height:1.2;margin:0}
-.sheet.style-minimal .sh-brand{display:block;order:-1;font-size:14.5pt;font-weight:800;letter-spacing:-0.04em;color:var(--sh-ink);line-height:1.16;margin-bottom:.9mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sheet.style-minimal .sh-stamp{border:0.3mm solid var(--sh-ink);border-radius:2.4mm;padding:1.7mm 3.4mm;background:var(--sh-tint);color:var(--sh-ink)}
-.sheet.style-minimal .sh-stamp b{font-size:8.4pt;color:var(--sh-ink);letter-spacing:-0.01em}
-.sheet.style-minimal .sh-stamp span{color:var(--sh-ink);opacity:.58;font-size:5.4pt}
+.sheet.style-minimal .sh-title h1{font-size:6.6pt;font-weight:600;letter-spacing:.14em;color:#7C8CA2;line-height:1.2;margin:0}
+.sheet.style-minimal .sh-brand{display:block;order:-1;font-size:14pt;font-weight:700;letter-spacing:-0.03em;color:var(--sh-ink);line-height:1.16;margin-bottom:.8mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheet.style-minimal .sh-stamp{border:0;border-radius:0;padding:0;background:transparent;color:var(--sh-ink);text-align:right}
+.sheet.style-minimal .sh-stamp b{font-size:7.2pt;font-weight:700;color:var(--sh-ink);letter-spacing:.16em;line-height:1.2}
+.sheet.style-minimal .sh-stamp span{color:#7C8CA2;opacity:1;font-size:5.2pt;letter-spacing:.22em;margin-top:.8mm}
 .sheet.style-minimal .sh-rule{display:none}
-.sheet.style-minimal .sh-body{gap:4mm;margin-top:5mm;justify-content:space-between}
-.sheet.style-minimal .sh-vehicle-top{margin-bottom:2.8mm;gap:2.2mm}
-.sheet.style-minimal .sh-plate{font-size:11.5pt;padding:1.4mm 3.2mm;border-width:0.35mm;border-radius:2mm;letter-spacing:.03em}
-.sheet.style-minimal .sh-deal{font-size:7.6pt;padding:1.45mm 3.2mm}
-.sheet.style-minimal .sh-model{font-size:26pt;letter-spacing:-0.045em;line-height:1.08;margin-bottom:3.6mm}
-.sheet.style-minimal .sh-model.is-long{font-size:21.5pt}
-.sheet.style-minimal .sh-model.is-xlong{font-size:18pt}
-.sheet.style-minimal .sh-model.is-xxlong{font-size:15.5pt}
-.sheet.style-minimal .sh-specs{display:flex;flex-wrap:wrap;gap:1.6mm;border:0;border-radius:0;overflow:visible}
-.sheet.style-minimal .sh-spec{display:flex;align-items:baseline;gap:1.3mm;border:0;background:#F4F6FA;border-radius:99mm;padding:1.55mm 3.2mm;min-width:0}
-.sheet.style-minimal .sh-spec dt{margin:0;font-size:6.5pt;font-weight:700;color:#75859B;letter-spacing:.01em}
-.sheet.style-minimal .sh-spec dd{font-size:8.2pt;font-weight:800;letter-spacing:-0.02em}
-.sheet.style-minimal .sh-total{background:linear-gradient(150deg,#FFFFFF 0%, var(--sh-t1) 46%, var(--sh-t2) 100%);border:0.35mm solid var(--sh-tb);border-radius:4.6mm;padding:5.4mm 6.4mm 5.2mm;overflow:hidden}
-.sheet.style-minimal .sh-total::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.5mm;background:var(--sh-ink)}
-.sheet.style-minimal .sh-total::after{content:"";position:absolute;right:-14mm;top:-20mm;width:56mm;height:56mm;border-radius:50%;background:var(--sh-glow);opacity:.72;pointer-events:none}
-.sheet.style-minimal .sh-total > *{position:relative;z-index:1}
-.sheet.style-minimal .sh-total-top{align-items:center}
+.sheet.style-minimal .sh-body{gap:4mm;margin-top:5.6mm;justify-content:flex-start}
+/* 차량 — 번호판·거래유형은 헤어라인 텍스트, 스펙은 칩 대신 헤어라인 구분선 */
+.sheet.style-minimal .sh-vehicle::before{content:"차량 정보";display:block;font-size:6.2pt;font-weight:600;letter-spacing:.13em;color:#64748B;line-height:1.2;margin-bottom:2.4mm}
+.sheet.style-minimal .sh-vehicle-top{margin-bottom:2.8mm;gap:2.8mm}
+.sheet.style-minimal .sh-plate{font-size:10.4pt;padding:1mm 2.6mm;border:1px solid #CBD5E1;border-radius:1.2mm;letter-spacing:.02em;font-weight:700;color:#334155;background:#fff;line-height:1.15}
+.sheet.style-minimal .sh-deal{font-size:7.4pt;font-weight:700;padding:0 0 0 2.8mm;border:0;border-left:1px solid #E2E8F0;border-radius:0;background:transparent;color:var(--sh-accent-d);letter-spacing:.02em;line-height:1.15}
+.sheet.style-minimal .sh-model{font-size:24pt;font-weight:700;letter-spacing:-0.03em;line-height:1.16;margin-bottom:3.2mm}
+.sheet.style-minimal .sh-model.is-long{font-size:20pt}
+.sheet.style-minimal .sh-model.is-xlong{font-size:17pt}
+.sheet.style-minimal .sh-model.is-xxlong{font-size:15pt}
+.sheet.style-minimal .sh-specs{display:flex;flex-wrap:wrap;gap:1mm 0;border:0;border-radius:0;overflow:visible}
+.sheet.style-minimal .sh-spec{display:flex;align-items:baseline;gap:1.5mm;border:0;background:transparent;border-radius:0;padding:0 3.2mm;min-width:0;border-left:1px solid #E2E8F0}
+.sheet.style-minimal .sh-spec:first-child{border-left:0;padding-left:0}
+.sheet.style-minimal .sh-spec dt{margin:0;font-size:6.6pt;font-weight:600;color:#64748B;letter-spacing:.02em}
+.sheet.style-minimal .sh-spec dd{font-size:8.4pt;font-weight:600;letter-spacing:-0.01em;color:var(--sh-ink)}
+/* 총액 — 순백 지면 + 상·하단 1px 헤어라인, 좌(라벨·한글 금액·1줄 설명) / 우(총액 숫자) 2단 */
+.sheet.style-minimal .sh-total{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"top top" "kr amount" "assure amount";align-items:start;column-gap:6mm;background:#FFFFFF;border:0;border-top:1px solid #1E293B;border-bottom:1px solid #1E293B;border-radius:0;padding:6mm 0 6.2mm;margin-top:auto;overflow:visible}
+.sheet.style-minimal .sh-total::before,.sheet.style-minimal .sh-total::after{display:none}
+.sheet.style-minimal .sh-total-top{grid-area:top;display:flex;align-items:center;justify-content:space-between;gap:3mm;margin-bottom:4mm}
 .sheet.style-minimal .sh-total-label{display:none}
-.sheet.style-minimal .sh-soft-badges{display:flex;align-items:center;gap:1.6mm;flex-wrap:wrap}
-.sheet.style-minimal .sh-badge-soft{background:var(--sh-ink);color:#fff;font-size:7.4pt;font-weight:800;letter-spacing:-0.01em;padding:1.4mm 3.2mm;border-radius:99mm;line-height:1;white-space:nowrap}
-.sheet.style-minimal .sh-badge-outline{background:#fff;color:var(--sh-accent-d);border:0.28mm solid var(--sh-tint-b);font-size:7.1pt;font-weight:800;letter-spacing:-0.01em;padding:1.25mm 3mm;border-radius:99mm;line-height:1;white-space:nowrap}
-.sheet.style-minimal .sh-total-pill{background:#fff;color:var(--sh-ink);border:0.28mm solid var(--sh-tb);font-size:7.1pt;padding:1.25mm 3mm;margin-left:auto}
-.sheet.style-minimal .sh-total-amount{margin-top:2.6mm;gap:1.8mm}
-.sheet.style-minimal .sh-total-amount .num{font-size:58pt;letter-spacing:-0.055em;font-weight:800}
-.sheet.style-minimal .sh-total-amount .won{font-size:19pt;color:var(--sh-accent-d)}
-.sheet.style-minimal .sh-total-kr{font-size:8.4pt;color:#54677F;font-weight:700;margin-top:1.8mm;letter-spacing:-0.01em}
-.sheet.style-minimal .sh-total-assure{display:block;margin-top:2.6mm;padding-top:2.2mm;border-top:0.25mm solid var(--sh-tint-b);font-size:7.6pt;font-weight:600;color:#44586F;line-height:1.45;letter-spacing:-0.02em}
-/* v2.3 각주형: 전시장 가격표 하단 각주 톤 — 항목·금액·할인율 100% 유지, 위계는 총액에 집중 */
-.sheet.style-minimal .sh-table{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:0.25mm solid #EEF1F5;border-radius:3mm;background:#FFFFFF;overflow:hidden}
-.sheet.style-minimal .sh-thead{grid-column:1 / -1;background:transparent;color:#64748B;font-size:6.1pt;font-weight:600;letter-spacing:.07em;padding:2.3mm 3.8mm 1.9mm;border-bottom:0.22mm solid #EEF1F5;justify-content:flex-start;line-height:1.2}
+.sheet.style-minimal .sh-soft-badges{display:flex;align-items:center;gap:0;flex-wrap:wrap}
+.sheet.style-minimal .sh-badge-soft{background:transparent;color:var(--sh-accent-d);font-size:7.2pt;font-weight:700;letter-spacing:.05em;padding:0;border-radius:0;line-height:1.25;white-space:nowrap}
+.sheet.style-minimal .sh-badge-outline{background:transparent;color:#64748B;border:0;font-size:7.2pt;font-weight:600;letter-spacing:.05em;padding:0;border-radius:0;line-height:1.25;white-space:nowrap}
+.sheet.style-minimal .sh-badge-outline::before{content:"·";margin:0 1.8mm;color:#94A3B8;font-weight:700}
+.sheet.style-minimal .sh-total-pill{align-self:center;background:transparent;color:#64748B;border:0;font-size:7pt;font-weight:600;letter-spacing:.04em;padding:0;margin:0;border-radius:0;line-height:1.25}
+.sheet.style-minimal .sh-total-kr{grid-area:kr;align-self:start;margin:0;font-size:8.6pt;color:#334155;font-weight:600;letter-spacing:-0.01em;line-height:1.3}
+.sheet.style-minimal .sh-total-assure{grid-area:assure;display:block;align-self:end;margin:0;padding:0;border-top:0;font-size:7.2pt;font-weight:500;color:#64748B;line-height:1.45;letter-spacing:-0.01em}
+.sheet.style-minimal .sh-total-amount{grid-area:amount;align-self:end;justify-content:flex-end;margin:0;gap:1.2mm;line-height:1;white-space:nowrap;color:var(--sh-ink)}
+.sheet.style-minimal .sh-total-amount .num{font-size:36pt;font-weight:700;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;line-height:1}
+.sheet.style-minimal .sh-total-amount .won{font-size:18pt;font-weight:600;color:#64748B;letter-spacing:0}
+.sheet.style-minimal .sh-total.is-incomplete .num{color:#8497B0}
+.sheet.style-minimal .sh-total.is-incomplete .sh-total-kr{color:#A2701D}
+/* v2.3 각주형(항목·금액·할인율 100% 유지) — 둥근 박스 대신 헤어라인 명세서 */
+.sheet.style-minimal .sh-table{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:0;border-bottom:1px solid #E2E8F0;border-radius:0;background:#FFFFFF;margin-top:auto;overflow:visible}
+.sheet.style-minimal .sh-thead{grid-column:1 / -1;background:transparent;color:#64748B;font-size:6.4pt;font-weight:600;letter-spacing:.13em;padding:0 0 2.6mm;border-bottom:1px solid #E2E8F0;justify-content:flex-start;line-height:1.2}
 .sheet.style-minimal .th-pre,.sheet.style-minimal .th-amt{display:none}
 .sheet.style-minimal .th-min{display:inline}
-.sheet.style-minimal .sh-row{grid-template-columns:4.6mm minmax(0,1fr) auto;column-gap:1.6mm;padding:1.95mm 3.4mm;border-top:0.22mm solid #EEF1F5}
+.sheet.style-minimal .sh-row{grid-template-columns:4.2mm minmax(0,1fr) auto;column-gap:1.6mm;padding:2.7mm 3.8mm 2.7mm 0;border-top:1px solid #E2E8F0}
 .sheet.style-minimal .sh-thead + .sh-row{border-top:0}
-.sheet.style-minimal .sh-table > :nth-child(n+3):nth-child(odd){border-left:0.22mm solid #EEF1F5}
-.sheet.style-minimal .sh-code{width:4.4mm;height:4.4mm;border-radius:1.1mm;background:#F1F5F9;color:#64748B;font-size:6.3pt;font-weight:600}
+.sheet.style-minimal .sh-row.sh-r{border-left:1px solid #EEF2F7;padding-left:4mm;padding-right:0}
+.sheet.style-minimal .sh-code{width:4.2mm;height:4.2mm;border-radius:0.9mm;background:#F8FAFC;border:1px solid #E2E8F0;color:#64748B;font-size:6.2pt;font-weight:600}
 .sheet.style-minimal .sh-row-name{font-size:7.5pt;font-weight:600;letter-spacing:-0.01em;line-height:1.24;color:#475569}
 .sheet.style-minimal .sh-row-name small{font-size:6.05pt;font-weight:500;color:#64748B;margin-top:.3mm;line-height:1.28;letter-spacing:0}
 .sheet.style-minimal .sh-row-amt{font-size:7.7pt;font-weight:500;letter-spacing:-0.01em;color:#475569}
 .sheet.style-minimal .sh-row-amt.is-zero{color:#64748B}
 .sheet.style-minimal .sh-row-amt.is-missing{font-size:6.6pt;font-weight:500;color:#64748B}
-.sheet.style-minimal .sh-row.is-muted .sh-code{background:#F4F6F9;color:#64748B}
-.sheet.style-minimal .sh-sum{background:#F8FAFC;border-top:0.22mm solid #E4E9F0;padding:1.95mm 3.4mm;justify-content:space-between;gap:1.5mm}
+.sheet.style-minimal .sh-row.is-muted .sh-code{background:#F8FAFC;color:#64748B}
+.sheet.style-minimal .sh-sum{background:transparent;border-top:1px solid #E2E8F0;border-left:1px solid #EEF2F7;padding:2.7mm 0 2.7mm 4mm;justify-content:space-between;gap:1.5mm}
 .sheet.style-minimal .sh-sum b{font-size:6.9pt;font-weight:600;color:#475569;letter-spacing:-0.01em;white-space:nowrap}
 .sheet.style-minimal .sh-sum .sh-row-amt{font-size:7.9pt;font-weight:600;letter-spacing:-0.01em;color:#475569}
-.sheet.style-minimal .sh-notice{background:transparent;border-left:0;border-radius:0;padding:0;font-size:6.6pt;color:#62748C;line-height:1.5;gap:2mm}
-.sheet.style-minimal .sh-notice b{color:#55677E;margin-right:1.2mm}
-.sheet.style-minimal .sh-notice-ico{width:3.9mm;height:3.9mm;color:#9AABC0}
-.sheet.style-minimal .sh-bottom{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr) 31mm;gap:3mm}
-.sheet.style-minimal .sh-box{border:0.3mm solid #E7EBF2;border-radius:3mm;padding:3.2mm 3.8mm}
-.sheet.style-minimal .sh-box.sh-tax{background:#F8FAFC}
-.sheet.style-minimal .sh-box-label{font-size:6.5pt;font-weight:700;letter-spacing:.08em;color:#64768C;margin-bottom:1.7mm}
-.sheet.style-minimal .sh-company-name{font-size:12pt;letter-spacing:-0.035em}
-.sheet.style-minimal .sh-contact{font-size:8pt;margin-top:1.2mm}
-.sheet.style-minimal .sh-inspect{font-size:7.8pt;padding:1.5mm 2.4mm;margin-top:2mm;border-radius:2mm}
+.sheet.style-minimal .sh-notice{background:transparent;border-left:0;border-radius:0;padding:0;margin-top:-0.8mm;font-size:6.6pt;color:#64748B;line-height:1.5;gap:2mm;word-break:keep-all}
+.sheet.style-minimal .sh-notice b{color:#475569;margin-right:1.2mm}
+.sheet.style-minimal .sh-notice-ico{width:3.6mm;height:3.6mm;color:#94A3B8}
+/* 하단 — 박스 대신 상단 1px 헤어라인 + 세로 구분선의 콜로폰 */
+.sheet.style-minimal .sh-bottom{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr) 30mm;gap:0;border-top:1px solid #1E293B;padding-top:3.8mm;margin-top:auto}
+.sheet.style-minimal .sh-box{border:0;border-radius:0;padding:0 4.4mm;background:transparent}
+.sheet.style-minimal .sh-box.sh-company{padding-left:0}
+.sheet.style-minimal .sh-box.sh-tax{background:transparent;border-left:1px solid #E2E8F0}
+.sheet.style-minimal .sh-box-label{font-size:6.2pt;font-weight:600;letter-spacing:.13em;color:#64748B;margin-bottom:1.9mm}
+.sheet.style-minimal .sh-company-name{font-size:12pt;font-weight:700;letter-spacing:-0.03em}
+.sheet.style-minimal .sh-contact{font-size:8pt;margin-top:1.3mm}
+.sheet.style-minimal .sh-inspect{font-size:7.6pt;font-weight:600;padding:0;margin-top:2.2mm;border:0;border-radius:0;background:transparent;color:var(--ok);gap:1.6mm}
+.sheet.style-minimal .sh-inspect-ico{width:4.2mm;height:4.2mm;font-size:6.2pt}
 .sheet.style-minimal .sh-tax-row{font-size:7.4pt;padding:.65mm 0}
-.sheet.style-minimal .sh-tax-note{font-size:6.2pt;margin-top:1.2mm;padding-top:1.3mm;line-height:1.45}
-.sheet.style-minimal .sh-qr{border:0.3mm solid #E7EBF2;border-radius:3mm;padding:2.2mm 1.8mm 2.4mm;gap:1.5mm}
-.sheet.style-minimal .sh-qr-box{width:25mm;height:25mm}
+.sheet.style-minimal .sh-tax-note{font-size:6.2pt;margin-top:1.3mm;padding-top:1.4mm;line-height:1.45;word-break:keep-all}
+.sheet.style-minimal .sh-qr{border:0;border-left:1px solid #E2E8F0;border-radius:0;padding:0 0 0 4.4mm;gap:1.6mm;align-items:center;justify-content:flex-start}
+.sheet.style-minimal .sh-qr-box{width:24mm;height:24mm}
 .sheet.style-minimal .sh-qr-cap b{font-size:6.5pt}
 .sheet.style-minimal .sh-qr-cap span{font-size:5.3pt}
-.sheet.style-minimal .sh-foot{margin-top:3mm;padding-top:2.2mm;border-top:0.25mm solid #E7EBF2;font-size:6.3pt;color:#66788F}
-/* 가로(landscape) — 쇼룸 미니멀은 내역 카드를 1열 컴팩트로 */
+.sheet.style-minimal .sh-foot{margin-top:4mm;padding-top:2.6mm;border-top:1px solid #E2E8F0;font-size:6.2pt;color:#64748B}
+/* 가로(landscape) — 쇼룸 미니멀은 내역을 1열 컴팩트로, 총액은 30pt대 */
 .sheet.style-minimal.landscape{padding:8.5mm 10mm 6.5mm}
-.sheet.style-minimal.landscape .sh-top{padding-bottom:2.4mm}
-.sheet.style-minimal.landscape .sh-logo{width:11.4mm;height:11.4mm;border-radius:2.4mm;font-size:15pt}
+.sheet.style-minimal.landscape .sh-top{padding:2.8mm 0 2.3mm}
+.sheet.style-minimal.landscape .sh-logo{width:10.6mm;height:10.6mm;font-size:14.5pt}
 .sheet.style-minimal.landscape .sh-brand{font-size:13pt}
-.sheet.style-minimal.landscape .sh-body{margin-top:4mm;gap:4mm}
-.sheet.style-minimal.landscape .sh-model{font-size:20pt;margin-bottom:2.4mm}
-.sheet.style-minimal.landscape .sh-specs{gap:1.2mm}
-.sheet.style-minimal.landscape .sh-spec{padding:1.25mm 2.4mm;gap:1.1mm}
+.sheet.style-minimal.landscape .sh-body{margin-top:4.2mm;gap:4mm}
+.sheet.style-minimal.landscape .sh-model{font-size:20pt;margin-bottom:2.6mm}
+.sheet.style-minimal.landscape .sh-specs{gap:1mm 0}
+.sheet.style-minimal.landscape .sh-spec{padding:0 2.4mm;gap:1.1mm}
 .sheet.style-minimal.landscape .sh-spec dt{font-size:6.1pt}
 .sheet.style-minimal.landscape .sh-spec dd{font-size:7.7pt}
-.sheet.style-minimal.landscape .sh-total{padding:4mm 5mm}
-.sheet.style-minimal.landscape .sh-total::after{width:44mm;height:44mm;right:-12mm;top:-16mm;opacity:.6}
-.sheet.style-minimal.landscape .sh-total-amount .num{font-size:41pt}
-.sheet.style-minimal.landscape .sh-total-amount .won{font-size:15pt}
+.sheet.style-minimal.landscape .sh-total{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"top top" "amount amount" "kr kr";align-self:center;row-gap:2.6mm;column-gap:3mm;padding:4.4mm 0 4.6mm;margin-top:0}
+.sheet.style-minimal.landscape .sh-total-amount{justify-content:flex-start}
+.sheet.style-minimal.landscape .sh-total-amount .num{font-size:32pt}
+.sheet.style-minimal.landscape .sh-total-amount .won{font-size:16pt}
 .sheet.style-minimal.landscape .sh-total-assure{display:none}
-.sheet.style-minimal.landscape .sh-table{display:flex;flex-direction:column}
-.sheet.style-minimal.landscape .sh-thead{padding:2mm 3.4mm 1.6mm;flex:none}
-.sheet.style-minimal.landscape .sh-row{flex:1 1 0;min-height:0;border-left:0 !important;padding:1.3mm 3.4mm}
-.sheet.style-minimal.landscape .sh-sum{flex:none;padding:1.7mm 3.4mm}
-.sheet.style-minimal.landscape .sh-qr{padding:2.2mm 1.8mm}
+.sheet.style-minimal.landscape .sh-table{display:flex;flex-direction:column;margin-top:0}
+.sheet.style-minimal.landscape .sh-thead{padding:0 0 1.8mm;flex:none}
+.sheet.style-minimal.landscape .sh-row{flex:1 1 0;min-height:0;border-left:0;padding:1.6mm 0}
+.sheet.style-minimal.landscape .sh-sum{flex:none;border-left:0;padding:1.8mm 0}
+.sheet.style-minimal.landscape .sh-qr{padding:0 0 0 4.4mm}
 .sheet.style-minimal.landscape .sh-qr-box{width:23mm;height:23mm}
 
 /* ============ 고객용 모바일 카드 ============ */
@@ -886,13 +903,13 @@ table.data td .sub{display:block;font-size:11px;color:var(--muted-2);font-weight
 
 /* ============ 금액 자릿수 대응 (10억 이상 · 1조 이상) ============ */
 .sheet .sh-total-amount.is-big .num{font-size:45pt}
-.sheet.style-minimal .sh-total-amount.is-big .num{font-size:48pt}
+.sheet.style-minimal .sh-total-amount.is-big .num{font-size:30pt}
 .sheet.landscape .sh-total-amount.is-big .num{font-size:36pt}
-.sheet.style-minimal.landscape .sh-total-amount.is-big .num{font-size:33pt}
+.sheet.style-minimal.landscape .sh-total-amount.is-big .num{font-size:27pt}
 .sheet .sh-total-amount.is-huge .num{font-size:37pt}
-.sheet.style-minimal .sh-total-amount.is-huge .num{font-size:40pt}
+.sheet.style-minimal .sh-total-amount.is-huge .num{font-size:24pt}
 .sheet.landscape .sh-total-amount.is-huge .num{font-size:29pt}
-.sheet.style-minimal.landscape .sh-total-amount.is-huge .num{font-size:26pt}
+.sheet.style-minimal.landscape .sh-total-amount.is-huge .num{font-size:22pt}
 .sheet .sh-company-name.is-long{font-size:10.5pt;letter-spacing:-0.025em}
 .sheet .sh-company-name.is-xlong{font-size:9pt;letter-spacing:-0.02em;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.18;overflow-wrap:anywhere}
 
@@ -2708,9 +2725,9 @@ function sheetHTML(st, c, opts){
       '<section class="sh-table" aria-label="총액 구성 항목">' +
         '<div class="sh-thead"><span class="th-pre">총액 구성 항목</span><span class="th-min">세부 산출 내역 (법정 표시 항목)</span><span class="th-amt">금액</span></div>' +
         '<div class="sh-row"><span class="sh-code">A</span><div class="sh-row-name">매매금액<small>차량 가격</small></div>' + amtHTML(c.A) + '</div>' +
-        '<div class="sh-row"><span class="sh-code">B</span><div class="sh-row-name">등록신청대행수수료<small>이전등록 대행 비용</small></div>' + amtHTML(c.B) + '</div>' +
+        '<div class="sh-row sh-r"><span class="sh-code">B</span><div class="sh-row-name">등록신청대행수수료<small>이전등록 대행 비용</small></div>' + amtHTML(c.B) + '</div>' +
         '<div class="sh-row' + (owned ? ' is-muted' : '') + '"><span class="sh-code">C</span><div class="sh-row-name">매매알선수수료<small>' + (owned ? '자기 소유 차량 — 알선수수료 부과 금지' : '알선 거래 매매알선수수료') + '</small></div>' + amtHTML(c.C) + '</div>' +
-        '<div class="sh-row"><span class="sh-code">D</span><div class="sh-row-name">관리비용<small>매도비 · 주차 · 상품화 비용 등</small></div>' + amtHTML(c.D) + '</div>' +
+        '<div class="sh-row sh-r"><span class="sh-code">D</span><div class="sh-row-name">관리비용<small>매도비 · 주차 · 상품화 비용 등</small></div>' + amtHTML(c.D) + '</div>' +
         '<div class="sh-row"><span class="sh-code">E</span><div class="sh-row-name">성능·상태점검책임보험료<small>' + esc(eNote) + '</small></div>' + amtHTML(c.E) + '</div>' +
         '<div class="sh-sum"><b>합계 (A+B+C+D+E)</b><span class="sh-row-amt">' + won(c.total) + '</span></div>' +
       '</section>' +
