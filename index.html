@@ -29,7 +29,7 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
 }
 html,body{margin:0;padding:0}
-#app{display:flex;flex-direction:column;min-height:100vh}
+#app{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 #app > .view{flex:1 0 auto}
 body{
   font-family:var(--font); color:var(--text); background:var(--bg);
@@ -192,7 +192,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .ms-min .ms-gsum .n{font-weight:800;color:var(--sh-ink)}
 .ms-min .ms-gsum b{font-size:10px}
 .ms-min .ms-bottom{margin-top:11px}
-.ms-min .ms-legal{margin-top:9px;padding-top:7px;font-size:8px;line-height:1.45}
+.ms-min .ms-legal{margin-top:9px;padding-top:7px;font-size:8px;line-height:1.45;color:#6B7B92}
 
 /* 공통 섹션 */
 .section{padding:74px 0}
@@ -385,6 +385,7 @@ select{appearance:none;-webkit-appearance:none;padding-right:30px}
 .total-value #totalNum{font-size:40px;font-weight:800;letter-spacing:-0.045em;font-variant-numeric:tabular-nums}
 .total-value small{font-size:17px;font-weight:700;color:#BCD2EF;margin-left:1px}
 .total-value.incomplete #totalNum{color:#9DB1CD}
+.total-value.is-huge #totalNum{font-size:30px}
 .total-kr{margin-top:8px;font-size:12px;font-weight:600;color:#A9C1E3;letter-spacing:0;min-height:18px;position:relative;z-index:1}
 .total-kr.incomplete{color:#E7C383}
 .total-bar{display:flex;height:9px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.10);margin-top:14px;gap:2px;position:relative;z-index:1}
@@ -527,7 +528,7 @@ button.lint-item:hover{filter:brightness(.975)}
 .sh-model{margin:0 0 3.4mm; font-size:24.5pt; font-weight:800; letter-spacing:-0.035em; line-height:1.14; color:var(--sh-ink); word-break:keep-all; overflow-wrap:anywhere}
 .sh-model.is-long{font-size:20.5pt}
 .sh-model.is-xlong{font-size:17.5pt}
-.sh-model.is-xxlong{font-size:15pt}
+.sh-model.is-xxlong{font-size:13.5pt}
 .sh-specs{display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); border:0.3mm solid #E4E9F1; border-radius:2.2mm; overflow:hidden; margin:0}
 .sh-spec{padding:2.5mm 3mm; border-left:0.3mm solid #E4E9F1; min-width:0}
 .sh-spec:first-child{border-left:0}
@@ -567,7 +568,7 @@ button.lint-item:hover{filter:brightness(.975)}
 .sh-box.sh-tax{background:#F7FAFE}
 .sh-box-label{font-size:7pt; font-weight:700; color:var(--muted); letter-spacing:.07em; margin-bottom:1.9mm; line-height:1.2}
 .sh-company-name{font-size:12.5pt; font-weight:800; color:var(--sh-ink); letter-spacing:-0.02em; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-.sh-contact{font-size:8.4pt; font-weight:600; color:#33465F; margin-top:1.4mm; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.sh-contact{font-size:8.4pt; font-weight:600; color:#33465F; margin-top:1.4mm; line-height:1.32; white-space:normal; overflow-wrap:anywhere}
 .sh-contact b{font-weight:800; color:var(--sh-ink)}
 .sh-inspect{display:flex; align-items:center; gap:1.6mm; margin-top:2.4mm; font-size:8.4pt; font-weight:800; color:var(--ok); background:var(--ok-l); border:0.3mm solid var(--ok-b); border-radius:1.8mm; padding:1.7mm 2.6mm; line-height:1.25}
 .sh-inspect-ico{flex:none; width:4.4mm; height:4.4mm; border-radius:50%; background:var(--ok); color:#fff; font-size:6.5pt; display:inline-flex; align-items:center; justify-content:center; font-weight:800; line-height:1}
@@ -667,7 +668,7 @@ button.lint-item:hover{filter:brightness(.975)}
 .sheet.style-minimal .sh-table > :nth-child(n+3):nth-child(odd){border-left:0.25mm solid #E7EBF2}
 .sheet.style-minimal .sh-code{width:5mm;height:5mm;border-radius:1.3mm;background:#E7EDF6;color:#4F627B;font-size:7.2pt}
 .sheet.style-minimal .sh-row-name{font-size:8.7pt;font-weight:800;letter-spacing:-0.02em;line-height:1.22;color:#243349}
-.sheet.style-minimal .sh-row-name small{font-size:6.5pt;font-weight:600;color:#8291A6;margin-top:.35mm;line-height:1.28;letter-spacing:-0.005em}
+.sheet.style-minimal .sh-row-name small{font-size:6.5pt;font-weight:600;color:#63758C;margin-top:.35mm;line-height:1.28;letter-spacing:-0.005em}
 .sheet.style-minimal .sh-row-amt{font-size:10.2pt;font-weight:800;letter-spacing:-0.03em;color:#1C2B42}
 .sheet.style-minimal .sh-row-amt.is-zero{color:#94A2B6}
 .sheet.style-minimal .sh-row-amt.is-missing{font-size:8pt}
@@ -675,13 +676,13 @@ button.lint-item:hover{filter:brightness(.975)}
 .sheet.style-minimal .sh-sum{background:var(--sh-sum);border-top:0.3mm solid var(--sh-sumb);padding:2.3mm 3.6mm;justify-content:space-between;gap:1.5mm}
 .sheet.style-minimal .sh-sum b{font-size:7.6pt;font-weight:800;color:var(--sh-ink);letter-spacing:-0.02em;white-space:nowrap}
 .sheet.style-minimal .sh-sum .sh-row-amt{font-size:10.6pt;font-weight:800;letter-spacing:-0.03em}
-.sheet.style-minimal .sh-notice{background:transparent;border-left:0;border-radius:0;padding:0;font-size:6.6pt;color:#7C8BA0;line-height:1.5;gap:2mm}
+.sheet.style-minimal .sh-notice{background:transparent;border-left:0;border-radius:0;padding:0;font-size:6.6pt;color:#62748C;line-height:1.5;gap:2mm}
 .sheet.style-minimal .sh-notice b{color:#55677E;margin-right:1.2mm}
 .sheet.style-minimal .sh-notice-ico{width:3.9mm;height:3.9mm;color:#9AABC0}
 .sheet.style-minimal .sh-bottom{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr) 31mm;gap:3mm}
 .sheet.style-minimal .sh-box{border:0.3mm solid #E7EBF2;border-radius:3mm;padding:3.2mm 3.8mm}
 .sheet.style-minimal .sh-box.sh-tax{background:#F8FAFC}
-.sheet.style-minimal .sh-box-label{font-size:6.5pt;font-weight:700;letter-spacing:.08em;color:#8493A8;margin-bottom:1.7mm}
+.sheet.style-minimal .sh-box-label{font-size:6.5pt;font-weight:700;letter-spacing:.08em;color:#64768C;margin-bottom:1.7mm}
 .sheet.style-minimal .sh-company-name{font-size:12pt;letter-spacing:-0.035em}
 .sheet.style-minimal .sh-contact{font-size:8pt;margin-top:1.2mm}
 .sheet.style-minimal .sh-inspect{font-size:7.8pt;padding:1.5mm 2.4mm;margin-top:2mm;border-radius:2mm}
@@ -691,7 +692,7 @@ button.lint-item:hover{filter:brightness(.975)}
 .sheet.style-minimal .sh-qr-box{width:25mm;height:25mm}
 .sheet.style-minimal .sh-qr-cap b{font-size:6.5pt}
 .sheet.style-minimal .sh-qr-cap span{font-size:5.3pt}
-.sheet.style-minimal .sh-foot{margin-top:3mm;padding-top:2.2mm;border-top:0.25mm solid #E7EBF2;font-size:6.3pt;color:#94A2B5}
+.sheet.style-minimal .sh-foot{margin-top:3mm;padding-top:2.2mm;border-top:0.25mm solid #E7EBF2;font-size:6.3pt;color:#66788F}
 /* 가로(landscape) — 쇼룸 미니멀은 내역 카드를 1열 컴팩트로 */
 .sheet.style-minimal.landscape{padding:8.5mm 10mm 6.5mm}
 .sheet.style-minimal.landscape .sh-top{padding-bottom:2.4mm}
@@ -734,6 +735,8 @@ button.lint-item:hover{filter:brightness(.975)}
 .mc-total{margin-top:12px;background:linear-gradient(135deg,var(--sh-t1),var(--sh-t2));border:1px solid var(--sh-tb);border-radius:14px;padding:12px 14px}
 .mc-total span{font-size:10.5px;font-weight:800;color:var(--sh-accent-d)}
 .mc-total b{display:block;font-size:27px;font-weight:800;letter-spacing:-0.045em;color:var(--sh-ink);font-variant-numeric:tabular-nums;line-height:1.15;margin-top:2px}
+.mc-total b.is-big{font-size:21px}
+.mc-total b.is-huge{font-size:17px}
 .mc-total small{display:block;font-size:10px;font-weight:700;color:#3C5A82;margin-top:3px}
 .mc-total em{display:inline-block;font-style:normal;font-size:9.5px;font-weight:800;color:#fff;background:var(--sh-ink);border-radius:99px;padding:2px 7px;margin-top:6px}
 .mc-rows{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #E4E9F1}
@@ -877,6 +880,44 @@ table.data td .sub{display:block;font-size:11px;color:var(--muted-2);font-weight
   .preview-foot{padding:0 2px}
   .page-head{padding-top:24px}
   .page-head h2{font-size:24px}
+}
+
+/* ============ 금액 자릿수 대응 (10억 이상 · 1조 이상) ============ */
+.sheet .sh-total-amount.is-big .num{font-size:45pt}
+.sheet.style-minimal .sh-total-amount.is-big .num{font-size:48pt}
+.sheet.landscape .sh-total-amount.is-big .num{font-size:36pt}
+.sheet.style-minimal.landscape .sh-total-amount.is-big .num{font-size:33pt}
+.sheet .sh-total-amount.is-huge .num{font-size:37pt}
+.sheet.style-minimal .sh-total-amount.is-huge .num{font-size:40pt}
+.sheet.landscape .sh-total-amount.is-huge .num{font-size:29pt}
+.sheet.style-minimal.landscape .sh-total-amount.is-huge .num{font-size:26pt}
+.sheet .sh-company-name.is-long{font-size:10.5pt;letter-spacing:-0.025em}
+.sheet .sh-company-name.is-xlong{font-size:9pt;letter-spacing:-0.02em;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.18;overflow-wrap:anywhere}
+
+/* ============ 차명(차종) 자동완성 드롭다운 ============ */
+.ac-wrap{position:relative}
+.ac-list{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:60;background:#fff;border:1px solid var(--line-d);border-radius:12px;box-shadow:0 18px 42px -16px rgba(11,25,44,.30), 0 2px 6px rgba(11,25,44,.08);padding:6px;max-height:min(348px, 46vh);overflow-y:auto;-webkit-overflow-scrolling:touch;text-align:left}
+.ac-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 8px 6px;font-size:10.5px;font-weight:800;color:var(--muted-2);letter-spacing:.01em;line-height:1.2}
+.ac-head span:last-child{font-weight:600;color:#93A1B3;white-space:nowrap}
+.ac-item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 9px;border-radius:9px;cursor:pointer;min-width:0;transition:background .1s}
+.ac-item:hover,.ac-item.is-active{background:var(--blue-l)}
+.ac-item.is-active{box-shadow:inset 0 0 0 1px var(--blue-m)}
+.ac-name{font-size:13px;font-weight:800;color:var(--navy);letter-spacing:-0.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.ac-meta{display:flex;gap:4px;flex:none;align-items:center}
+.ac-tag{font-size:10px;font-weight:700;color:#4A5D75;background:#F1F4F9;border-radius:99px;padding:2px 7px;white-space:nowrap;line-height:1.3}
+.ac-empty{padding:13px 10px;font-size:12px;font-weight:600;color:var(--muted);text-align:center;line-height:1.55}
+/* iOS Safari 입력 자동 확대 방지 (16px) + 좁은 화면 입력칸 여유 */
+@media (max-width:899px) and (pointer:coarse){
+  input[type="text"],select,textarea{font-size:16px}
+  .inp .pre{left:9px}
+  .inp .suf{right:9px}
+  .inp.pre input{padding-left:20px}
+  .inp.suf input{padding-right:22px}
+  .rate-ctl{height:36px}
+  .rate-ctl input{height:30px;width:42px;font-size:16px}
+  #csvPaste{font-size:16px;line-height:1.5}
+  .archive-tools input[type="text"]{font-size:16px}
+  .ac-item{min-height:44px;padding:10px}
 }
 
 /* ============ 인쇄 ============ */
@@ -1159,7 +1200,10 @@ table.data td .sub{display:block;font-size:11px;color:var(--muted-2);font-weight
           </div>
           <div class="field full" data-k="model">
             <label for="f-model">차명 (트림 포함) <span class="req">필수</span></label>
-            <input id="f-model" type="text" data-text="model" placeholder="예: 그랜저 IG 하이브리드 2.4 프리미엄" maxlength="48" autocomplete="off">
+            <div class="ac-wrap">
+              <input id="f-model" type="text" data-text="model" placeholder="예: 그랜저 IG 하이브리드 2.4 프리미엄" maxlength="48" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="modelAcList" aria-haspopup="listbox">
+              <div class="ac-list" id="modelAcList" role="listbox" aria-label="차종 자동완성" hidden></div>
+            </div>
             <p class="fmsg" data-msg="model"></p>
           </div>
           <div class="field" data-k="mileage">
@@ -1974,11 +2018,46 @@ function numOrNull(v){
   if (!isFinite(n)) return null;
   return Math.min(99999999999, Math.max(0, Math.round(n)));
 }
+function parseMoneyDigits(v){
+  var s = str(v);
+  s = s.replace(/[０-９]/g, function(ch){ return String.fromCharCode(ch.charCodeAt(0) - 0xFEE0); })
+       .replace(/[,，\s]/g, '').replace(/[₩￦원]/g, '');
+  if (/^[-−]/.test(s)) return '0';
+  s = s.replace(/^[+]/, '');
+  if (/[만억]/.test(s)){
+    if (/^(?:\d+(?:\.\d+)?[만억])+$/.test(s)){
+      var total = 0;
+      s.replace(/(\d+(?:\.\d+)?)([만억])/g, function(_, num, unit){
+        total += Number(num) * (unit === '억' ? 100000000 : 10000);
+        return '';
+      });
+      if (isFinite(total)) return String(Math.round(total));
+    }
+  }
+  return s.split('.')[0].replace(/[^0-9]/g, '');
+}
+function moneyNum(v){
+  if (v == null) return null;
+  var digits = parseMoneyDigits(v);
+  if (digits === '') return null;
+  var n = Number(digits);
+  if (!isFinite(n)) return null;
+  return Math.min(99999999999, Math.max(0, Math.round(n)));
+}
 function intVal(v, dflt){
   if (v == null || v === '') return dflt;
-  var n = Number(String(v).replace(/[^0-9-]/g, ''));
+  var s = String(v).replace(/[０-９]/g, function(ch){ return String.fromCharCode(ch.charCodeAt(0) - 0xFEE0); }).trim().replace(/\s+/g, '');
+  if (s === '') return dflt;
+  var neg = /^[-−]/.test(s);
+  s = s.replace(/^[+]|^[-−]/, '');
+  var dot = s.indexOf('.');
+  if (dot >= 0) s = s.slice(0, dot);
+  var digits = s.replace(/[^0-9]/g, '');
+  if (digits === '') return dflt;
+  var n = Number(digits);
   if (!isFinite(n)) return dflt;
-  return Math.max(-999, Math.min(999, Math.round(n)));
+  n = Math.max(-999, Math.min(999, Math.round(n)));
+  return neg ? -n : n;
 }
 function toKorean(n){
   n = Math.floor(Math.abs(Number(n) || 0));
@@ -2051,6 +2130,282 @@ var SAMPLES = [
 ];
 
 /* ============================================================
+   차종 자동완성 데이터 (내장 100종 · 외부 요청 0건)
+   - n: 표시 차명 / f: 연료 / t: 변속기 / k: 검색 키워드(영문·브랜드)
+   ============================================================ */
+var CAR_MODELS = [
+  { n: '그랜저 IG 2.5 가솔린', f: '가솔린', t: '오토', k: 'grandeur ig 현대 hyundai' },
+  { n: '그랜저 IG 하이브리드 2.4 프리미엄', f: '하이브리드', t: '오토', k: 'grandeur ig hev hybrid 현대 hyundai' },
+  { n: '그랜저 GN7 2.5 가솔린', f: '가솔린', t: '오토', k: 'grandeur gn7 현대 hyundai' },
+  { n: '그랜저 GN7 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'grandeur gn7 hev hybrid 현대 hyundai' },
+  { n: '아반떼 CN7 1.6 가솔린 인스퍼레이션', f: '가솔린', t: 'CVT', k: 'avante cn7 elantra 현대 hyundai' },
+  { n: '아반떼 CN7 1.6 하이브리드', f: '하이브리드', t: 'DCT', k: 'avante cn7 hev hybrid elantra 현대 hyundai' },
+  { n: '아반떼 AD 1.6 가솔린', f: '가솔린', t: '오토', k: 'avante ad elantra 현대 hyundai' },
+  { n: '쏘나타 디 엣지 2.5 가솔린', f: '가솔린', t: '오토', k: 'sonata edge dn8 현대 hyundai' },
+  { n: '쏘나타 디 엣지 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'sonata edge dn8 hev hybrid 현대 hyundai' },
+  { n: '쏘나타 DN8 2.0 가솔린', f: '가솔린', t: '오토', k: 'sonata dn8 현대 hyundai' },
+  { n: '쏘나타 DN8 2.0 하이브리드', f: '하이브리드', t: '오토', k: 'sonata dn8 hev hybrid 현대 hyundai' },
+  { n: '싼타페 MX5 2.5 가솔린', f: '가솔린', t: '오토', k: 'santa fe mx5 현대 hyundai' },
+  { n: '싼타페 MX5 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'santa fe mx5 hev hybrid 현대 hyundai' },
+  { n: '싼타페 TM 2.0 디젤', f: '디젤', t: '오토', k: 'santa fe tm 현대 hyundai' },
+  { n: '싼타페 TM 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'santa fe tm hev hybrid 현대 hyundai' },
+  { n: '투싼 NX4 1.6 가솔린', f: '가솔린', t: '오토', k: 'tucson nx4 현대 hyundai' },
+  { n: '투싼 NX4 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'tucson nx4 hev hybrid 현대 hyundai' },
+  { n: '팰리세이드 2.2 디젤', f: '디젤', t: '오토', k: 'palisade 현대 hyundai' },
+  { n: '팰리세이드 3.8 가솔린', f: '가솔린', t: '오토', k: 'palisade 현대 hyundai' },
+  { n: '캐스퍼 1.0 가솔린', f: '가솔린', t: '오토', k: 'casper 현대 hyundai' },
+  { n: '아이오닉 5 롱레인지', f: '전기', t: '오토', k: 'ioniq 5 ev 현대 hyundai' },
+  { n: '아이오닉 6 롱레인지', f: '전기', t: '오토', k: 'ioniq 6 ev 현대 hyundai' },
+  { n: '코나 1.6 가솔린', f: '가솔린', t: 'CVT', k: 'kona 현대 hyundai' },
+  { n: '코나 일렉트릭', f: '전기', t: '오토', k: 'kona ev electric 현대 hyundai' },
+  { n: '베뉴 1.6 가솔린', f: '가솔린', t: 'CVT', k: 'venue 현대 hyundai' },
+  { n: '넥쏘 수소전기', f: '수소', t: '오토', k: 'nexo hydrogen 현대 hyundai' },
+  { n: 'K5 DL3 2.0 가솔린', f: '가솔린', t: '오토', k: 'k5 dl3 기아 kia' },
+  { n: 'K5 DL3 1.6 터보 가솔린', f: '가솔린', t: '오토', k: 'k5 dl3 기아 kia' },
+  { n: 'K5 DL3 2.0 하이브리드', f: '하이브리드', t: '오토', k: 'k5 dl3 hev hybrid 기아 kia' },
+  { n: 'K8 GL3 2.5 가솔린', f: '가솔린', t: '오토', k: 'k8 gl3 기아 kia' },
+  { n: 'K8 GL3 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'k8 gl3 hev hybrid 기아 kia' },
+  { n: 'K9 3.8 가솔린', f: '가솔린', t: '오토', k: 'k9 기아 kia' },
+  { n: '쏘렌토 MQ4 2.2 디젤', f: '디젤', t: 'DCT', k: 'sorento mq4 기아 kia' },
+  { n: '쏘렌토 MQ4 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'sorento mq4 hev hybrid 기아 kia' },
+  { n: '스포티지 NQ5 2.0 디젤', f: '디젤', t: '오토', k: 'sportage nq5 기아 kia' },
+  { n: '스포티지 NQ5 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'sportage nq5 hev hybrid 기아 kia' },
+  { n: '카니발 KA4 2.2 디젤', f: '디젤', t: '오토', k: 'carnival ka4 기아 kia' },
+  { n: '카니발 KA4 1.6 터보 하이브리드', f: '하이브리드', t: '오토', k: 'carnival ka4 hev hybrid 기아 kia' },
+  { n: '모닝 1.0 가솔린', f: '가솔린', t: '오토', k: 'morning picanto 기아 kia' },
+  { n: '레이 1.0 가솔린', f: '가솔린', t: '오토', k: 'ray 기아 kia' },
+  { n: 'EV3 롱레인지', f: '전기', t: '오토', k: 'ev3 기아 kia' },
+  { n: 'EV6 롱레인지', f: '전기', t: '오토', k: 'ev6 기아 kia' },
+  { n: 'EV9 롱레인지', f: '전기', t: '오토', k: 'ev9 기아 kia' },
+  { n: '셀토스 1.6 터보 가솔린', f: '가솔린', t: 'DCT', k: 'seltos 기아 kia' },
+  { n: '셀토스 1.6 디젤', f: '디젤', t: 'DCT', k: 'seltos 기아 kia' },
+  { n: 'G70 2.0 터보 가솔린', f: '가솔린', t: '오토', k: 'genesis g70 제네시스' },
+  { n: 'G80 2.5 터보 가솔린', f: '가솔린', t: '오토', k: 'genesis g80 제네시스' },
+  { n: 'G80 3.5 터보 가솔린', f: '가솔린', t: '오토', k: 'genesis g80 제네시스' },
+  { n: 'G90 3.5 터보 가솔린', f: '가솔린', t: '오토', k: 'genesis g90 제네시스' },
+  { n: 'GV70 2.5 터보 가솔린', f: '가솔린', t: '오토', k: 'genesis gv70 제네시스' },
+  { n: 'GV70 일렉트릭', f: '전기', t: '오토', k: 'genesis gv70 ev electric 제네시스' },
+  { n: 'GV80 2.5 터보 가솔린', f: '가솔린', t: '오토', k: 'genesis gv80 제네시스' },
+  { n: 'GV60 퍼포먼스', f: '전기', t: '오토', k: 'genesis gv60 제네시스' },
+  { n: '토레스 1.5 터보 가솔린', f: '가솔린', t: '오토', k: 'torres kg모빌리티 kgm' },
+  { n: '토레스 EVX', f: '전기', t: '오토', k: 'torres evx kg모빌리티 kgm' },
+  { n: '티볼리 1.6 가솔린', f: '가솔린', t: '오토', k: 'tivoli kg모빌리티 kgm' },
+  { n: '렉스턴 스포츠 2.2 디젤', f: '디젤', t: '오토', k: 'rexton sports kg모빌리티 kgm' },
+  { n: '코란도 1.5 터보 가솔린', f: '가솔린', t: '오토', k: 'korando kg모빌리티 kgm' },
+  { n: '트랙스 크로스오버 1.4 터보', f: '가솔린', t: '오토', k: 'trax crossover 쉐보레 chevrolet' },
+  { n: '트레일블레이저 1.3 터보', f: '가솔린', t: '오토', k: 'trailblazer 쉐보레 chevrolet' },
+  { n: '말리부 2.0 터보', f: '가솔린', t: '오토', k: 'malibu 쉐보레 chevrolet' },
+  { n: '콜로라도 2.8 디젤', f: '디젤', t: '오토', k: 'colorado 쉐보레 chevrolet' },
+  { n: 'QM6 2.0 LPG', f: 'LPG', t: 'CVT', k: 'qm6 르노 renault' },
+  { n: 'QM6 2.0 디젤', f: '디젤', t: '오토', k: 'qm6 르노 renault' },
+  { n: '그랑 콜레오스 2.0 가솔린', f: '가솔린', t: '오토', k: 'grand koleos 르노 renault' },
+  { n: '아르카나 1.3 터보', f: '가솔린', t: 'DCT', k: 'arkana 르노 renault' },
+  { n: '테슬라 모델 3', f: '전기', t: '오토', k: 'tesla model 3' },
+  { n: '테슬라 모델 3 롱레인지', f: '전기', t: '오토', k: 'tesla model 3 long range' },
+  { n: '테슬라 모델 Y', f: '전기', t: '오토', k: 'tesla model y' },
+  { n: '테슬라 모델 Y 롱레인지', f: '전기', t: '오토', k: 'tesla model y long range' },
+  { n: '테슬라 모델 S', f: '전기', t: '오토', k: 'tesla model s' },
+  { n: '테슬라 모델 X', f: '전기', t: '오토', k: 'tesla model x' },
+  { n: 'BMW 320i', f: '가솔린', t: '오토', k: 'bmw 320i' },
+  { n: 'BMW 520i', f: '가솔린', t: '오토', k: 'bmw 520i' },
+  { n: 'BMW 520i M 스포츠', f: '가솔린', t: '오토', k: 'bmw 520i m sport' },
+  { n: 'BMW 530i', f: '가솔린', t: '오토', k: 'bmw 530i' },
+  { n: 'BMW X3 xDrive20i', f: '가솔린', t: '오토', k: 'bmw x3' },
+  { n: 'BMW X5 xDrive40i', f: '가솔린', t: '오토', k: 'bmw x5' },
+  { n: '벤츠 C200 아방가르드', f: '가솔린', t: '오토', k: 'benz mercedes c200' },
+  { n: '벤츠 C300 4MATIC', f: '가솔린', t: '오토', k: 'benz mercedes c300' },
+  { n: '벤츠 E200', f: '가솔린', t: '오토', k: 'benz mercedes e200' },
+  { n: '벤츠 E250', f: '가솔린', t: '오토', k: 'benz mercedes e250' },
+  { n: '벤츠 E300 4MATIC', f: '가솔린', t: '오토', k: 'benz mercedes e300' },
+  { n: '벤츠 E350 4MATIC', f: '가솔린', t: '오토', k: 'benz mercedes e350' },
+  { n: '벤츠 GLC300 4MATIC', f: '가솔린', t: '오토', k: 'benz mercedes glc300' },
+  { n: '벤츠 GLE 450 4MATIC', f: '가솔린', t: '오토', k: 'benz mercedes gle450' },
+  { n: '벤츠 S450 4MATIC', f: '가솔린', t: '오토', k: 'benz mercedes s450' },
+  { n: '아우디 A6 45 TFSI', f: '가솔린', t: 'DCT', k: 'audi a6' },
+  { n: '아우디 A6 55 TFSI', f: '가솔린', t: 'DCT', k: 'audi a6' },
+  { n: '아우디 Q5 45 TFSI', f: '가솔린', t: 'DCT', k: 'audi q5' },
+  { n: '아우디 Q7 45 TFSI', f: '가솔린', t: '오토', k: 'audi q7' },
+  { n: '볼보 XC60 B5', f: '가솔린', t: '오토', k: 'volvo xc60' },
+  { n: '볼보 XC90 B6', f: '가솔린', t: '오토', k: 'volvo xc90' },
+  { n: '렉서스 ES300h', f: '하이브리드', t: 'CVT', k: 'lexus es300h' },
+  { n: '렉서스 ES350', f: '가솔린', t: '오토', k: 'lexus es350' },
+  { n: '렉서스 RX450h', f: '하이브리드', t: 'CVT', k: 'lexus rx450h' },
+  { n: '포르쉐 카이엔', f: '가솔린', t: '오토', k: 'porsche cayenne' },
+  { n: '포르쉐 마칸', f: '가솔린', t: 'DCT', k: 'porsche macan' },
+  { n: '포르쉐 911 카레라', f: '가솔린', t: 'DCT', k: 'porsche 911 carrera' },
+  { n: '미니 쿠퍼 S', f: '가솔린', t: 'DCT', k: 'mini cooper' }
+];
+
+var AC_CHOSEONG = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+var AC_FOLD = { 'ㄲ': 'ㄱ', 'ㄸ': 'ㄷ', 'ㅃ': 'ㅂ', 'ㅆ': 'ㅅ', 'ㅉ': 'ㅈ' };
+function acNorm(s){ return str(s).toLowerCase().replace(/\s+/g, ''); }
+function acChoseong(s){
+  var out = '';
+  for (var i = 0; i < s.length; i++){
+    var c = s.charCodeAt(i);
+    if (c >= 0xAC00 && c <= 0xD7A3){ var ch = AC_CHOSEONG.charAt(Math.floor((c - 0xAC00) / 588)); out += (AC_FOLD[ch] || ch); }
+  }
+  return out;
+}
+function acFoldJamo(s){
+  var out = '';
+  for (var i = 0; i < s.length; i++){ var ch = s.charAt(i); out += (AC_FOLD[ch] || ch); }
+  return out;
+}
+CAR_MODELS.forEach(function(m){
+  m._n = acNorm(m.n);
+  m._keys = str(m.k || '').toLowerCase().split(/\s+/).filter(Boolean);
+  m._c = acChoseong(m.n);
+});
+function acSearchModels(query, limit){
+  var q = str(query).trim().toLowerCase();
+  if (!q) return CAR_MODELS.slice(0, limit || 10);
+  var tokens = q.split(/\s+/).filter(Boolean);
+  var scored = [];
+  CAR_MODELS.forEach(function(m, idx){
+    var best = 9;
+    for (var ti = 0; ti < tokens.length; ti++){
+      var tk = tokens[ti];
+      var isCon = /^[ㄱ-ㅎ]+$/.test(tk);
+      var inName = m._n.indexOf(tk) >= 0;
+      var inKey = false;
+      for (var ki = 0; ki < m._keys.length; ki++){
+        var kw = m._keys[ki];
+        if (tk.length >= 2 ? kw.indexOf(tk) === 0 : kw === tk){ inKey = true; break; }
+      }
+      var inCho = isCon && m._c.indexOf(acFoldJamo(tk)) >= 0;
+      if (!inName && !inKey && !inCho) { best = 99; break; }
+      var sc = inName ? (m._n.indexOf(tk) === 0 ? 0 : 1) : (inCho ? 1.5 : 2);
+      if (sc < best) best = sc;
+    }
+    if (best < 99) scored.push({ m: m, idx: idx, score: best });
+  });
+  scored.sort(function(a, b){ return a.score - b.score || a.idx - b.idx; });
+  return scored.slice(0, limit || 8).map(function(x){ return x.m; });
+}
+
+/* ---- 자동완성 드롭다운 UI ---- */
+var acState = { open: false, items: [], active: -1 };
+var acSilentFocus = false;
+function acInputEl(){ return document.getElementById('f-model'); }
+function acListEl(){ return document.getElementById('modelAcList'); }
+function acMark(){
+  var list = acListEl(), input = acInputEl();
+  if (!list || !input) return;
+  var items = list.querySelectorAll('.ac-item');
+  for (var i = 0; i < items.length; i++){
+    var on = (i === acState.active);
+    items[i].classList.toggle('is-active', on);
+    items[i].setAttribute('aria-selected', on ? 'true' : 'false');
+  }
+  if (acState.active >= 0 && items[acState.active]){
+    var el = items[acState.active];
+    input.setAttribute('aria-activedescendant', el.id);
+    var top = el.offsetTop, bh = el.offsetHeight, st = list.scrollTop, ch = list.clientHeight;
+    if (top < st + 30) list.scrollTop = Math.max(0, top - 34);
+    else if (top + bh > st + ch) list.scrollTop = top + bh - ch + 4;
+  } else {
+    input.removeAttribute('aria-activedescendant');
+  }
+}
+function acRender(){
+  var list = acListEl(), input = acInputEl();
+  if (!list || !input) return;
+  var q = input.value.trim();
+  var res = acSearchModels(q, q ? 8 : 10);
+  acState.items = res;
+  acState.active = res.length ? 0 : -1;
+  list.innerHTML = '';
+  if (!res.length){
+    var empty = document.createElement('div'); empty.className = 'ac-empty';
+    empty.textContent = '일치하는 차종이 없습니다 — 차명을 직접 입력해도 됩니다.';
+    list.appendChild(empty);
+  } else {
+    var head = document.createElement('div'); head.className = 'ac-head';
+    var h1 = document.createElement('span'); h1.textContent = (q ? '검색 결과 ' + res.length + '개' : '인기 차종 TOP ' + res.length);
+    var h2 = document.createElement('span'); h2.textContent = '↑↓ 이동 · Enter 선택';
+    head.appendChild(h1); head.appendChild(h2); list.appendChild(head);
+    res.forEach(function(m, i){
+      var it = document.createElement('div'); it.className = 'ac-item'; it.id = 'modelAcOpt' + i;
+      it.setAttribute('role', 'option'); it.setAttribute('data-idx', String(i));
+      var nm = document.createElement('span'); nm.className = 'ac-name'; nm.textContent = m.n;
+      var meta = document.createElement('span'); meta.className = 'ac-meta';
+      if (m.f){ var tf = document.createElement('span'); tf.className = 'ac-tag'; tf.textContent = m.f; meta.appendChild(tf); }
+      if (m.t){ var tt = document.createElement('span'); tt.className = 'ac-tag'; tt.textContent = m.t; meta.appendChild(tt); }
+      it.appendChild(nm); it.appendChild(meta);
+      list.appendChild(it);
+    });
+  }
+  acMark();
+}
+function acOpen(){
+  var list = acListEl(), input = acInputEl();
+  if (!list || !input) return;
+  acState.open = true;
+  list.hidden = false;
+  input.setAttribute('aria-expanded', 'true');
+  acRender();
+}
+function acClose(){
+  var list = acListEl(), input = acInputEl();
+  if (!list || !input) return;
+  acState.open = false;
+  list.hidden = true;
+  input.setAttribute('aria-expanded', 'false');
+  input.removeAttribute('aria-activedescendant');
+  acState.active = -1;
+}
+function acMove(d){
+  if (!acState.open || !acState.items.length) return;
+  var n = acState.items.length;
+  acState.active = (acState.active + d + n) % n;
+  acMark();
+}
+function acSelect(i){
+  var m = acState.items[i];
+  if (!m) return;
+  state.model = m.n;
+  if (m.f) state.fuel = m.f;
+  if (m.t) state.transmission = m.t;
+  var input = acInputEl();
+  if (input) input.value = m.n;
+  var fEl = document.getElementById('f-fuel'), tEl = document.getElementById('f-transmission');
+  if (fEl) fEl.value = state.fuel;
+  if (tEl) tEl.value = state.transmission;
+  acClose();
+  render();
+  if (input && document.activeElement !== input){
+    acSilentFocus = true;
+    try { input.focus({ preventScroll: true }); } catch (err){ input.focus(); }
+    acSilentFocus = false;
+  }
+}
+function bindModelAutocomplete(){
+  var input = acInputEl(), list = acListEl();
+  if (!input || !list) return;
+  var wrap = input.closest ? input.closest('.ac-wrap') : null;
+  document.addEventListener('pointerdown', function(ev){
+    if (acState.open && !(wrap && wrap.contains(ev.target))) acClose();
+  }, true);
+  input.addEventListener('focus', function(){ if (acSilentFocus) return; acOpen(); });
+  input.addEventListener('click', function(){ if (!acState.open) acOpen(); });
+  input.addEventListener('input', function(){ acOpen(); });
+  input.addEventListener('keydown', function(ev){
+    var k = ev.key;
+    if (k === 'ArrowDown'){ ev.preventDefault(); if (!acState.open) acOpen(); else acMove(1); }
+    else if (k === 'ArrowUp'){ ev.preventDefault(); if (!acState.open) acOpen(); else acMove(-1); }
+    else if (k === 'Enter'){ if (acState.open && acState.active >= 0 && acState.items.length){ ev.preventDefault(); acSelect(acState.active); } }
+    else if (k === 'Escape'){ if (acState.open){ ev.preventDefault(); acClose(); } }
+    else if (k === 'Tab'){ if (acState.open) acClose(); }
+  });
+  list.addEventListener('mousedown', function(ev){ ev.preventDefault(); });
+  list.addEventListener('click', function(ev){
+    var it = ev.target.closest ? ev.target.closest('.ac-item') : null;
+    if (it) acSelect(Number(it.getAttribute('data-idx')));
+  });
+}
+
+/* ============================================================
    상태 · 환경설정
    ============================================================ */
 function emptyState(){
@@ -2116,12 +2471,12 @@ function savePrefs(){ storageSet('prefs', JSON.stringify(prefs)); }
    금지 표현(과장·허위) 간이 점검
    ============================================================ */
 var BANNED_RULES = [
-  { re: /최저가\s*(?:보장|도전|수준)?/g, reason: '근거 없는 최상급 가격 표현' },
-  { re: /최고가(?:\s*보장)?/g, reason: '근거 없는 최상급 가격 표현' },
-  { re: /무사고\s*(?:확정|보장|인증)?/g, reason: '사고 이력 단정 표현' },
-  { re: /100\s*%\s*(?:무사고|보장|안전|정품|신품)/g, reason: '과장·단정 표현' },
-  { re: /(?:전손|침수)\s*(?:없음|아님|무)/g, reason: '사고 이력 단정 표현' },
-  { re: /(?:완벽|절대|최강|1등|전국\s*최저|역대급|파격|보장)/g, reason: '과장·단정 표현' }
+  { re: /최\s*저\s*가\s*(?:보\s*장|도\s*전|수\s*준)?/g, reason: '근거 없는 최상급 가격 표현' },
+  { re: /최\s*고\s*가(?:\s*보\s*장)?/g, reason: '근거 없는 최상급 가격 표현' },
+  { re: /무\s*사\s*고\s*(?:확\s*정|보\s*장|인\s*증)?/g, reason: '사고 이력 단정 표현' },
+  { re: /1\s*0\s*0\s*[%％]\s*(?:무\s*사\s*고|보\s*장|안\s*전|정\s*품|신\s*품)/g, reason: '과장·단정 표현' },
+  { re: /(?:전\s*손|침\s*수)\s*(?:없\s*음|아\s*님|무)/g, reason: '사고 이력 단정 표현' },
+  { re: /(?:완\s*벽|절\s*대|최\s*강|1\s*등|전\s*국\s*최\s*저|역\s*대\s*급|파\s*격|보\s*장)/g, reason: '과장·단정 표현' }
 ];
 function findBanned(text){
   if (!text) return [];
@@ -2205,9 +2560,9 @@ function compute(s){
   /* 제세공과금 예상(참고용 · 총액 미포함) */
   var acq = 0, edu = 0, rural = 0;
   if (A != null && A > 0){
-    acq = Math.floor(A * 7 / 100 / 10) * 10;
-    edu = Math.floor(acq * (1 / 3) * 0.20 / 10) * 10;
-    rural = Math.floor(acq * (2 / 3) * 0.10 / 10) * 10;
+    acq = Math.floor(A * 7 / 1000) * 10;
+    edu = Math.floor(acq / 150) * 10;
+    rural = Math.floor(acq / 150) * 10;
   }
   var taxSum = acq + edu + rural;
 
@@ -2271,6 +2626,7 @@ function sheetHTML(st, c, opts){
   var s = st, owned = c.owned;
   var sheetStyle = prefs.sheetStyle === 'precise' ? 'precise' : 'minimal';
   var comp = str(s.company).trim();
+  var compCls = 'sh-company-name' + (comp.length > 20 ? ' is-xlong' : (comp.length > 14 ? ' is-long' : ''));
   var logo = prefs.logo;
   var logoInner = logo ? '<img src="' + esc(logo) + '" alt="상사 로고">' : esc(comp ? comp.charAt(0) : '₩');
   var logoCls = 'sh-logo' + (logo ? ' has-logo' : '');
@@ -2281,6 +2637,8 @@ function sheetHTML(st, c, opts){
   var modelCls = 'sh-model' + modelSizeClass(model);
   var modelTxt = model ? esc(model) : '차명을 입력하세요';
   var totalKr = c.totalComplete ? ('일금 ' + toKorean(c.total) + ' 원정') : '일부 항목이 비어 있어 합계가 확정되지 않았습니다';
+  var totalTxt = fmt(c.total);
+  var totalCls = totalTxt.length >= 16 ? ' is-huge' : (totalTxt.length >= 13 ? ' is-big' : '');
   var eNote = c.Ebase == null ? '기본료 미입력' : ('기본료 ' + won(c.Ebase) + ' · ' + c.rateText);
   var inspectCls = '', inspectIco = '?', inspectTxt = '성능·상태점검 여부 미입력';
   if (s.inspection === 'done'){
@@ -2341,7 +2699,7 @@ function sheetHTML(st, c, opts){
           '<span class="sh-soft-badges"><span class="sh-badge-soft">부대비용 포함 총액</span><span class="sh-badge-outline">정찰가 투명 공개</span></span>' +
           '<span class="sh-total-pill">제세공과금 별도</span>' +
         '</div>' +
-        '<div class="sh-total-amount"><span class="num">' + fmt(c.total) + '</span><span class="won">원</span></div>' +
+        '<div class="sh-total-amount' + totalCls + '"><span class="num">' + totalTxt + '</span><span class="won">원</span></div>' +
         '<div class="sh-total-kr">' + esc(totalKr) + '</div>' +
         '<div class="sh-total-assure">등록대행·성능보험·관리비 등 부대비용이 모두 반영된 실제 총액입니다.</div>' +
       '</section>' +
@@ -2361,7 +2719,7 @@ function sheetHTML(st, c, opts){
       '<div class="sh-bottom">' +
         '<section class="sh-box sh-company">' +
           '<div class="sh-box-label">판매 상사 정보</div>' +
-          '<div class="sh-company-name">' + esc(comp || '상사명 미입력') + '</div>' +
+          '<div class="' + compCls + '">' + esc(comp || '상사명 미입력') + '</div>' +
           '<div class="sh-contact"><b>' + esc(mgr ? '담당 ' + mgr : '담당 미입력') + '</b> · ' + esc(ph || '연락처 미입력') + '</div>' +
           '<div class="sh-inspect' + inspectCls + '"><span class="sh-inspect-ico">' + inspectIco + '</span><span>' + esc(inspectTxt) + '</span></div>' +
         '</section>' +
@@ -2370,7 +2728,7 @@ function sheetHTML(st, c, opts){
           '<div class="sh-tax-row"><span>취득세 (비영업용 승용 7%)</span><b>' + esc(taxAcq) + '</b></div>' +
           '<div class="sh-tax-row"><span>지방교육세 · 농어촌특별세</span><b>' + esc(taxEdu) + '</b></div>' +
           '<div class="sh-tax-row"><span>지역개발채권 · 번호판 등</span><b>지자체 기준 별도</b></div>' +
-          '<p class="sh-tax-note">총액(A+B+C+D+E)에는 제세공과금이 포함되지 않습니다. 위 세액은 예상치이며 실제 고지액은 관할 등록관청 기준입니다.</p>' +
+          '<p class="sh-tax-note">총액(A+B+C+D+E) 제세공과금 미포함 · 위 세액은 예상치 · 차종별 감면 별도 · 실제 고지액은 관할 등록관청 기준</p>' +
         '</section>' +
         '<section class="sh-qr" aria-label="QR 코드">' +
           '<div class="sh-qr-box">' + qrBox + '</div>' +
@@ -2403,7 +2761,7 @@ function mobileCardHTML(st, c){
   }
   var inspectTxt = s.inspection === 'done' ? '성능·상태점검 완료' + (str(s.inspectionDate).trim() ? ' · ' + str(s.inspectionDate).trim() : '') : (s.inspection === 'pending' ? '성능·상태점검 진행 중' : '성능·상태점검 여부 미입력');
   var kr = c.totalComplete ? ('일금 ' + toKorean(c.total) + ' 원정') : '일부 항목이 비어 있어 합계가 확정되지 않았습니다';
-  var tax = (c.A != null && c.A > 0) ? ('취득세 예상 약 ' + won(c.tax.acq) + ' · 지방교육세·농어촌특별세 약 ' + won(c.tax.edu + c.tax.rural)) : '매매금액을 입력하면 세액 예상치가 계산됩니다';
+  var tax = (c.A != null && c.A > 0) ? ('취득세 예상 약 ' + won(c.tax.acq) + ' · 지방교육세·농어촌특별세 약 ' + won(c.tax.edu + c.tax.rural) + ' (차종별 감면 별도)') : '매매금액을 입력하면 세액 예상치가 계산됩니다(차종별 감면 별도)';
   var contact = [str(s.manager).trim() ? '담당 ' + str(s.manager).trim() : '', str(s.phone).trim()].filter(Boolean).join(' · ') || '연락처 미입력';
   return '<div class="phone" data-theme="' + esc(prefs.theme) + '">' +
     '<div class="phone-scr">' +
@@ -2418,7 +2776,7 @@ function mobileCardHTML(st, c){
         '<div class="mc-specs">' + esc(specs) + '</div>' +
         '<div class="mc-total">' +
           '<span>총액 (수수료 포함 A+B+C+D+E)</span>' +
-          '<b>' + won(c.total) + '</b>' +
+          '<b' + (won(c.total).length >= 16 ? ' class="is-huge"' : (won(c.total).length >= 13 ? ' class="is-big"' : '')) + '>' + won(c.total) + '</b>' +
           '<small>' + esc(kr) + '</small>' +
           '<em>제세공과금 별도</em>' +
         '</div>' +
@@ -2622,6 +2980,7 @@ function renderTotal(c){
   $('#feeSum').textContent = won(c.total);
   var kr = $('#totalKr');
   var tv = $('#totalValue');
+  if (tv) tv.classList.toggle('is-huge', fmt(c.total).length >= 16);
   if (c.totalComplete){
     kr.textContent = '일금 ' + toKorean(c.total) + ' 원정';
     kr.classList.remove('incomplete');
@@ -2780,8 +3139,8 @@ function buildAds(c){
   var legal = '※ ' + CONFIG.LEGAL_NOTE;
   var specLine = yearTxt + ' · ' + milTxt + ' · ' + fuel + ' · ' + trans + ' · ' + color;
   var taxLine = c.tax.sum > 0
-    ? ('취득세 등 예상액: 약 ' + won(c.tax.sum) + ' (비영업용 승용차 7% 기준 예상 · 실제 고지액은 관할 등록관청 기준)')
-    : '취득세 등은 매매금액 입력 시 자동으로 계산됩니다.';
+    ? ('취득세 등 예상액: 약 ' + won(c.tax.sum) + ' (비영업용 승용차 7% 기준 예상 · 차종별 감면 별도 · 실제 고지액은 관할 등록관청 기준)')
+    : '취득세 등은 매매금액 입력 시 자동으로 계산됩니다(차종별 감면 별도).';
   var crypto = '제세공과금(취득세·지역개발채권 등)은 총액에 포함되지 않으며 구매자 별도입니다.';
   var feeLines = [
     '· A 매매금액 ' + A,
@@ -2790,7 +3149,7 @@ function buildAds(c){
     '· D 관리비용 ' + D,
     '· E 성능·상태점검책임보험료 ' + E + ' (' + eNote + ')'
   ];
-  var keepLine = function(x){ return x !== null && x !== undefined && x !== false && x !== ''; };
+  var keepLine = function(x){ return x !== null && x !== undefined && x !== false; };
 
   /* ① 엔카·KB차차차형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 스펙·장점·상담 / 하단: 법정 A~E */
   var enka = [
@@ -2800,7 +3159,7 @@ function buildAds(c){
     '거래 유형: ' + dealTxt,
     '',
     '■ 성능·상태점검: ' + inspFull,
-    promo ? ('■ 차량 장점: ' + promo) : '',
+    promo ? ('■ 차량 장점: ' + promo) : null,
     '■ 상담 안내: ' + company + ' · ' + contact + ' — 전화·문자 문의 환영합니다.',
     '',
     '※ 법정 표시 세부 내역 (A~E)',
@@ -2815,7 +3174,7 @@ function buildAds(c){
     '[당근마켓] ' + model + ' · ' + totalLine,
     specLine,
     '성능·상태점검 ' + inspFull + ' · ' + dealTxt,
-    promo,
+    promo || null,
     company + ' · ' + contact + ' — 편하게 채팅·전화 주세요.',
     '',
     '※ 법정 표시 세부 내역 (A~E)',
@@ -2840,7 +3199,7 @@ function buildAds(c){
     '',
     '2. 성능·상태점검 및 차량 장점',
     '성능·상태점검 ' + inspFull + ' — 성능기록부는 현장에서 확인하실 수 있습니다.',
-    promo,
+    promo || null,
     '',
     '3. 상담 안내',
     company + ' · ' + contact,
@@ -2866,7 +3225,7 @@ function buildAds(c){
     totalLine,
     specLine,
     '성능·상태점검 ' + inspFull + ' · ' + dealTxt,
-    promo,
+    promo || null,
     '상담: ' + contact,
     '※ 법정 표시 세부 내역: A 매매금액 ' + A + ' / B 등록신청대행수수료 ' + B + ' / C 매매알선수수료 ' + C + (owned ? '(부과 없음)' : '') + ' / D 관리비용 ' + D + ' / E 성능·상태점검책임보험료 ' + E,
     '제세공과금 별도'
@@ -2953,7 +3312,7 @@ function flashReject(el){
 function onMoneyInput(el){
   var key = el.dataset.money;
   if (key === 'C' && state.dealType === 'owned'){
-    var attempted = el.value.replace(/[^0-9]/g, '');
+    var attempted = parseMoneyDigits(el.value);
     el.value = '0';
     state.C = 0;
     if (/[1-9]/.test(attempted)){
@@ -2965,11 +3324,14 @@ function onMoneyInput(el){
     render();
     return;
   }
+  var rawVal = el.value;
+  var hasUnit = /[만억]/.test(rawVal);
   var n = digitsBeforeCaret(el);
-  var digits = el.value.replace(/[^0-9]/g, '').slice(0, 11);
-  state[key] = digits ? Number(digits) : null;
-  el.value = digits ? fmt(Number(digits)) : '';
-  placeCaret(el, n);
+  var digits = parseMoneyDigits(rawVal).slice(0, 11);
+  state[key] = digits === '' ? null : Number(digits);
+  el.value = digits === '' ? '' : fmt(Number(digits));
+  if (hasUnit){ try { el.setSelectionRange(el.value.length, el.value.length); } catch (err){} }
+  else placeCaret(el, n);
   render();
 }
 
@@ -2984,10 +3346,15 @@ function onMileageInput(el){
 
 function onRateInput(el){
   var raw = el.value;
-  var neg = raw.replace(/\s/g, '').charAt(0) === '-';
-  var digits = raw.replace(/[^0-9]/g, '').slice(0, 3);
+  var s = raw.replace(/[０-９]/g, function(ch){ return String.fromCharCode(ch.charCodeAt(0) - 0xFEE0); }).replace(/\s/g, '');
+  var neg = /^[-−]/.test(s);
+  var body = s.replace(/^[+]|^[-−]/, '');
+  var dot = body.indexOf('.');
+  if (dot >= 0) body = body.slice(0, dot);
+  var digits = body.replace(/[^0-9]/g, '').slice(0, 3);
   if (neg && digits === ''){ el.value = '-'; state.Erate = 0; render(); return; }
-  var out = (neg ? '-' : '') + digits;
+  if (neg && digits === '0') digits = '';
+  var out = (neg && digits !== '' ? '-' : '') + digits;
   el.value = out;
   state.Erate = digits === '' ? 0 : (neg ? -Number(digits) : Number(digits));
   render();
@@ -3049,6 +3416,7 @@ function newId(){ return 'car-' + Date.now().toString(36) + '-' + Math.random().
 function whenStr(ts){
   if (!ts) return '—';
   var d = new Date(ts);
+  if (isNaN(d.getTime())) return '—';
   return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
 }
 
@@ -3337,11 +3705,11 @@ function rowToState(o){
   st.fuel = str(o.fuel).trim();
   st.transmission = str(o.transmission).trim();
   st.color = str(o.color).trim().slice(0, 16);
-  st.A = numOrNull(o.A); st.B = numOrNull(o.B);
-  var rawC = numOrNull(o.C);
+  st.A = moneyNum(o.A); st.B = moneyNum(o.B);
+  var rawC = moneyNum(o.C);
   st.C = dealType === 'owned' ? (rawC || 0) : (rawC == null ? 0 : rawC);
   st.cPrev = dealType === 'broker' ? (rawC || 0) : 0;
-  st.D = numOrNull(o.D); st.Ebase = numOrNull(o.Ebase);
+  st.D = moneyNum(o.D); st.Ebase = moneyNum(o.Ebase);
   st.Erate = intVal(o.Erate, 0);
   st.company = str(o.company).trim().slice(0, 30);
   st.manager = str(o.manager).trim().slice(0, 16);
@@ -3827,6 +4195,7 @@ function bindEvents(){
   });
   $('#btnNew').addEventListener('click', newCar);
   $('#btnSave').addEventListener('click', saveCurrent);
+  bindModelAutocomplete();
   $('#btnOrient').addEventListener('click', toggleOrientation);
   $('#btnPrint').addEventListener('click', printSingle);
 
@@ -3896,12 +4265,22 @@ function bindEvents(){
     if (!f) return;
     var reader = new FileReader();
     reader.onload = function(){
-      var txt = String(reader.result || '');
+      var buf = reader.result;
+      var txt = '';
+      try {
+        if (window.TextDecoder && buf instanceof ArrayBuffer){
+          try { txt = new TextDecoder('utf-8', { fatal: true }).decode(buf); }
+          catch (e1){
+            try { txt = new TextDecoder('euc-kr').decode(buf); }
+            catch (e2){ txt = new TextDecoder('utf-8').decode(buf); }
+          }
+        } else { txt = String(buf || ''); }
+      } catch (err){ txt = ''; }
       $('#csvPaste').value = txt;
       if (parseBatchText(txt)) toast(f.name + ' · ' + batchItems.length + '대를 분석했습니다');
     };
     reader.onerror = function(){ toast('CSV 파일을 읽지 못했습니다'); };
-    reader.readAsText(f, 'utf-8');
+    reader.readAsArrayBuffer(f);
     this.value = '';
   });
   $('#btnParseCsv').addEventListener('click', function(){
@@ -3985,6 +4364,9 @@ window.__chaprice = {
   sampleCSVText: sampleCSVText,
   getBatchItems: function(){ return batchItems.map(function(it){ return { model: it.st.model, plate: it.st.plate, total: it.c.total, pass: it.pass, errs: it.errs, warns: it.warns }; }); },
   getArchive: function(){ return readSaved(); },
+  acSearch: function(q){ return acSearchModels(q, q ? 8 : 10).map(function(m){ return { name: m.n, fuel: m.f, transmission: m.t }; }); },
+  carModelCount: function(){ return CAR_MODELS.length; },
+  acState: function(){ return { open: acState.open, count: acState.items.length, active: acState.active }; },
   storagePrefix: CONFIG.STORAGE_PREFIX
 };
 
