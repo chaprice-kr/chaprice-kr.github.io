@@ -659,23 +659,24 @@ button.lint-item:hover{filter:brightness(.975)}
 .sheet.style-minimal .sh-total-amount .won{font-size:19pt;color:var(--sh-accent-d)}
 .sheet.style-minimal .sh-total-kr{font-size:8.4pt;color:#54677F;font-weight:700;margin-top:1.8mm;letter-spacing:-0.01em}
 .sheet.style-minimal .sh-total-assure{display:block;margin-top:2.6mm;padding-top:2.2mm;border-top:0.25mm solid var(--sh-tint-b);font-size:7.6pt;font-weight:600;color:#44586F;line-height:1.45;letter-spacing:-0.02em}
-.sheet.style-minimal .sh-table{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:0.3mm solid #E7EBF2;border-radius:3.4mm;background:#F8FAFC;overflow:hidden}
-.sheet.style-minimal .sh-thead{grid-column:1 / -1;background:transparent;color:#6C7C92;font-size:6.8pt;font-weight:800;letter-spacing:.08em;padding:2.5mm 4mm 2mm;border-bottom:0.25mm solid #E7EBF2;justify-content:flex-start;line-height:1.2}
+/* v2.3 각주형: 전시장 가격표 하단 각주 톤 — 항목·금액·할인율 100% 유지, 위계는 총액에 집중 */
+.sheet.style-minimal .sh-table{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:0.25mm solid #EEF1F5;border-radius:3mm;background:#FFFFFF;overflow:hidden}
+.sheet.style-minimal .sh-thead{grid-column:1 / -1;background:transparent;color:#64748B;font-size:6.1pt;font-weight:600;letter-spacing:.07em;padding:2.3mm 3.8mm 1.9mm;border-bottom:0.22mm solid #EEF1F5;justify-content:flex-start;line-height:1.2}
 .sheet.style-minimal .th-pre,.sheet.style-minimal .th-amt{display:none}
 .sheet.style-minimal .th-min{display:inline}
-.sheet.style-minimal .sh-row{grid-template-columns:5.2mm minmax(0,1fr) auto;column-gap:1.8mm;padding:2.3mm 3.6mm;border-top:0.25mm solid #E7EBF2}
+.sheet.style-minimal .sh-row{grid-template-columns:4.6mm minmax(0,1fr) auto;column-gap:1.6mm;padding:1.95mm 3.4mm;border-top:0.22mm solid #EEF1F5}
 .sheet.style-minimal .sh-thead + .sh-row{border-top:0}
-.sheet.style-minimal .sh-table > :nth-child(n+3):nth-child(odd){border-left:0.25mm solid #E7EBF2}
-.sheet.style-minimal .sh-code{width:5mm;height:5mm;border-radius:1.3mm;background:#E7EDF6;color:#4F627B;font-size:7.2pt}
-.sheet.style-minimal .sh-row-name{font-size:8.7pt;font-weight:800;letter-spacing:-0.02em;line-height:1.22;color:#243349}
-.sheet.style-minimal .sh-row-name small{font-size:6.5pt;font-weight:600;color:#63758C;margin-top:.35mm;line-height:1.28;letter-spacing:-0.005em}
-.sheet.style-minimal .sh-row-amt{font-size:10.2pt;font-weight:800;letter-spacing:-0.03em;color:#1C2B42}
-.sheet.style-minimal .sh-row-amt.is-zero{color:#94A2B6}
-.sheet.style-minimal .sh-row-amt.is-missing{font-size:8pt}
-.sheet.style-minimal .sh-row.is-muted .sh-code{background:#EDF1F6;color:#8A99AE}
-.sheet.style-minimal .sh-sum{background:var(--sh-sum);border-top:0.3mm solid var(--sh-sumb);padding:2.3mm 3.6mm;justify-content:space-between;gap:1.5mm}
-.sheet.style-minimal .sh-sum b{font-size:7.6pt;font-weight:800;color:var(--sh-ink);letter-spacing:-0.02em;white-space:nowrap}
-.sheet.style-minimal .sh-sum .sh-row-amt{font-size:10.6pt;font-weight:800;letter-spacing:-0.03em}
+.sheet.style-minimal .sh-table > :nth-child(n+3):nth-child(odd){border-left:0.22mm solid #EEF1F5}
+.sheet.style-minimal .sh-code{width:4.4mm;height:4.4mm;border-radius:1.1mm;background:#F1F5F9;color:#64748B;font-size:6.3pt;font-weight:600}
+.sheet.style-minimal .sh-row-name{font-size:7.5pt;font-weight:600;letter-spacing:-0.01em;line-height:1.24;color:#475569}
+.sheet.style-minimal .sh-row-name small{font-size:6.05pt;font-weight:500;color:#64748B;margin-top:.3mm;line-height:1.28;letter-spacing:0}
+.sheet.style-minimal .sh-row-amt{font-size:7.7pt;font-weight:500;letter-spacing:-0.01em;color:#475569}
+.sheet.style-minimal .sh-row-amt.is-zero{color:#64748B}
+.sheet.style-minimal .sh-row-amt.is-missing{font-size:6.6pt;font-weight:500;color:#64748B}
+.sheet.style-minimal .sh-row.is-muted .sh-code{background:#F4F6F9;color:#64748B}
+.sheet.style-minimal .sh-sum{background:#F8FAFC;border-top:0.22mm solid #E4E9F0;padding:1.95mm 3.4mm;justify-content:space-between;gap:1.5mm}
+.sheet.style-minimal .sh-sum b{font-size:6.9pt;font-weight:600;color:#475569;letter-spacing:-0.01em;white-space:nowrap}
+.sheet.style-minimal .sh-sum .sh-row-amt{font-size:7.9pt;font-weight:600;letter-spacing:-0.01em;color:#475569}
 .sheet.style-minimal .sh-notice{background:transparent;border-left:0;border-radius:0;padding:0;font-size:6.6pt;color:#62748C;line-height:1.5;gap:2mm}
 .sheet.style-minimal .sh-notice b{color:#55677E;margin-right:1.2mm}
 .sheet.style-minimal .sh-notice-ico{width:3.9mm;height:3.9mm;color:#9AABC0}
@@ -710,9 +711,9 @@ button.lint-item:hover{filter:brightness(.975)}
 .sheet.style-minimal.landscape .sh-total-amount .won{font-size:15pt}
 .sheet.style-minimal.landscape .sh-total-assure{display:none}
 .sheet.style-minimal.landscape .sh-table{display:flex;flex-direction:column}
-.sheet.style-minimal.landscape .sh-thead{padding:2.2mm 3.4mm 1.8mm;flex:none}
-.sheet.style-minimal.landscape .sh-row{flex:1 1 0;min-height:0;border-left:0 !important;padding:1.6mm 3.4mm}
-.sheet.style-minimal.landscape .sh-sum{flex:none;padding:2.2mm 3.4mm}
+.sheet.style-minimal.landscape .sh-thead{padding:2mm 3.4mm 1.6mm;flex:none}
+.sheet.style-minimal.landscape .sh-row{flex:1 1 0;min-height:0;border-left:0 !important;padding:1.3mm 3.4mm}
+.sheet.style-minimal.landscape .sh-sum{flex:none;padding:1.7mm 3.4mm}
 .sheet.style-minimal.landscape .sh-qr{padding:2.2mm 1.8mm}
 .sheet.style-minimal.landscape .sh-qr-box{width:23mm;height:23mm}
 
@@ -739,12 +740,13 @@ button.lint-item:hover{filter:brightness(.975)}
 .mc-total b.is-huge{font-size:17px}
 .mc-total small{display:block;font-size:10px;font-weight:700;color:#3C5A82;margin-top:3px}
 .mc-total em{display:inline-block;font-style:normal;font-size:9.5px;font-weight:800;color:#fff;background:var(--sh-ink);border-radius:99px;padding:2px 7px;margin-top:6px}
-.mc-rows{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #E4E9F1}
-.mc-rows li{display:flex;align-items:center;gap:7px;padding:7px 0;border-bottom:1px solid #EDF1F6;font-size:11px}
-.mc-rows .c{width:17px;height:17px;border-radius:5px;background:var(--sh-tint);color:var(--sh-accent-d);font-weight:800;font-size:9.5px;display:inline-flex;align-items:center;justify-content:center;flex:none}
-.mc-rows .n{flex:1;color:#33465F;font-weight:700}
-.mc-rows b{font-weight:800;color:var(--sh-ink);font-variant-numeric:tabular-nums}
-.mc-rows b.zero{color:#8A98AC}
+.mc-fee-cap{margin:10px 0 0;font-size:9px;font-weight:600;color:#64748B;letter-spacing:.02em;line-height:1.3}
+.mc-rows{list-style:none;margin:4px 0 0;padding:0;border-top:1px solid #EEF1F5}
+.mc-rows li{display:flex;align-items:center;gap:6px;padding:5px 0;border-bottom:1px solid #F1F4F8;font-size:10px;line-height:1.3}
+.mc-rows .c{width:14px;height:14px;border-radius:4px;background:#F1F5F9;color:#64748B;font-weight:600;font-size:8.5px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.mc-rows .n{flex:1;color:#64748B;font-weight:500}
+.mc-rows b{font-weight:600;color:#475569;font-variant-numeric:tabular-nums}
+.mc-rows b.zero{color:#64748B}
 .mc-tax{margin-top:10px;background:#fff;border:1px solid #E4E9F1;border-radius:10px;padding:9px 11px;font-size:10px;color:var(--muted);font-weight:600;line-height:1.55}
 .mc-tax b{color:var(--sh-ink);font-weight:800}
 .mc-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:11px}
@@ -2780,6 +2782,7 @@ function mobileCardHTML(st, c){
           '<small>' + esc(kr) + '</small>' +
           '<em>제세공과금 별도</em>' +
         '</div>' +
+        '<div class="mc-fee-cap">※ 세부 산출 내역 (법정 표시 항목)</div>' +
         '<ul class="mc-rows">' +
           row('A', '매매금액', c.A) +
           row('B', '등록신청대행수수료', c.B) +
@@ -3131,27 +3134,26 @@ function buildAds(c){
   var C = c.C == null ? '미입력' : won(c.C);
   var D = c.D == null ? '미입력' : won(c.D);
   var E = c.E == null ? '미입력' : won(c.E);
-  var eNote = c.Ebase == null ? '기본료 미입력' : ('기본료 ' + won(c.Ebase) + ' · ' + c.rateText);
+  var rateTxt = c.rateText || '할인·할증 0%';
   var totalTxt = won(c.total);
   var totalLine = '부대비용 포함 총액 ' + totalTxt;
-  var ownedSuffix = owned ? ' — 자기 소유 차량, 부과하지 않음' : '';
   var promo = c.promoOK;
   var legal = '※ ' + CONFIG.LEGAL_NOTE;
   var specLine = yearTxt + ' · ' + milTxt + ' · ' + fuel + ' · ' + trans + ' · ' + color;
   var taxLine = c.tax.sum > 0
     ? ('취득세 등 예상액: 약 ' + won(c.tax.sum) + ' (비영업용 승용차 7% 기준 예상 · 차종별 감면 별도 · 실제 고지액은 관할 등록관청 기준)')
     : '취득세 등은 매매금액 입력 시 자동으로 계산됩니다(차종별 감면 별도).';
-  var crypto = '제세공과금(취득세·지역개발채권 등)은 총액에 포함되지 않으며 구매자 별도입니다.';
-  var feeLines = [
-    '· A 매매금액 ' + A,
-    '· B 등록신청대행수수료 ' + B,
-    '· C 매매알선수수료 ' + C + ownedSuffix,
-    '· D 관리비용 ' + D,
-    '· E 성능·상태점검책임보험료 ' + E + ' (' + eNote + ')'
-  ];
+  /* v2.3 각주형 — A~E 항목명·금액·성능보험 할인·할증률·제세공과금 별도를 단정한 1줄 각주로 */
+  var feeFoot = '※ 부대비용 포함 총액 기준 (' +
+    'A 매매금액 ' + A + ' / ' +
+    'B 등록신청대행수수료 ' + B + ' / ' +
+    'C 매매알선수수료 ' + C + (owned ? '(자기 소유·부과 없음)' : '') + ' / ' +
+    'D 관리비용 ' + D + ' / ' +
+    'E 성능·상태점검책임보험료 ' + E + '(' + rateTxt + ')' +
+    ') · 취득세 등 제세공과금 별도';
   var keepLine = function(x){ return x !== null && x !== undefined && x !== false; };
 
-  /* ① 엔카·KB차차차형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 스펙·장점·상담 / 하단: 법정 A~E */
+  /* ① 엔카·KB차차차형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 스펙·장점·상담 / 하단: 1줄 각주 */
   var enka = [
     '[엔카 · KB차차차 광고]',
     model + ' | ' + totalLine,
@@ -3162,14 +3164,11 @@ function buildAds(c){
     promo ? ('■ 차량 장점: ' + promo) : null,
     '■ 상담 안내: ' + company + ' · ' + contact + ' — 전화·문자 문의 환영합니다.',
     '',
-    '※ 법정 표시 세부 내역 (A~E)',
-    feeLines.join('\n'),
-    '· 합계(A+B+C+D+E) ' + totalTxt,
-    '※ ' + crypto,
+    feeFoot,
     legal
   ].filter(keepLine).join('\n');
 
-  /* ② 당근마켓형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 매력·성능점검·상담 / 하단: 법정 A~E */
+  /* ② 당근마켓형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 매력·성능점검·상담 / 하단: 1줄 각주 */
   var danggeun = [
     '[당근마켓] ' + model + ' · ' + totalLine,
     specLine,
@@ -3177,13 +3176,10 @@ function buildAds(c){
     promo || null,
     company + ' · ' + contact + ' — 편하게 채팅·전화 주세요.',
     '',
-    '※ 법정 표시 세부 내역 (A~E)',
-    'A 매매금액 ' + A + ' / B 등록신청대행수수료 ' + B + ' / C 매매알선수수료 ' + C + ownedSuffix + ' / D 관리비용 ' + D + ' / E 성능·상태점검책임보험료 ' + E,
-    '합계(A+B+C+D+E) ' + totalTxt,
-    '※ ' + crypto
+    feeFoot
   ].filter(keepLine).join('\n');
 
-  /* ③ 블로그·카페형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 스펙·장점·성능점검·상담 / 하단: 법정 A~E + 제세공과금 */
+  /* ③ 블로그·카페형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 스펙·장점·성능점검·상담 / 하단: 1줄 각주 + 세액 예상 */
   var blog = [
     '[' + model + ' — ' + totalLine + ']',
     '',
@@ -3205,21 +3201,12 @@ function buildAds(c){
     company + ' · ' + contact,
     '전화·문자로 편하게 문의해 주세요.',
     '',
-    '※ 법정 표시 세부 내역 (A~E)',
-    '· A 매매금액: ' + A,
-    '· B 등록신청대행수수료: ' + B,
-    '· C 매매알선수수료: ' + C + ownedSuffix,
-    '· D 관리비용: ' + D,
-    '· E 성능·상태점검책임보험료: ' + E + ' (' + eNote + ')',
-    '· 합계(A+B+C+D+E): ' + totalTxt,
-    '',
-    '※ 제세공과금 별도 안내 (총액 미포함 · 구매자 부담)',
-    '취득세·지방교육세·농어촌특별세·지역개발채권(도시철도채권)·번호판 등 등록 비용은 총액에 포함되지 않습니다.',
-    taxLine,
+    feeFoot,
+    '※ ' + taxLine,
     legal
   ].filter(keepLine).join('\n');
 
-  /* ④ 문자·카톡 안내형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 스펙·성능점검·상담 / 하단: 법정 A~E */
+  /* ④ 문자·카톡 안내형 — 첫 줄: 차명 + 부대비용 포함 총액 / 중간: 스펙·성능점검·상담 / 하단: 1줄 각주 */
   var sms = [
     '[' + company + '] ' + model,
     totalLine,
@@ -3227,8 +3214,7 @@ function buildAds(c){
     '성능·상태점검 ' + inspFull + ' · ' + dealTxt,
     promo || null,
     '상담: ' + contact,
-    '※ 법정 표시 세부 내역: A 매매금액 ' + A + ' / B 등록신청대행수수료 ' + B + ' / C 매매알선수수료 ' + C + (owned ? '(부과 없음)' : '') + ' / D 관리비용 ' + D + ' / E 성능·상태점검책임보험료 ' + E,
-    '제세공과금 별도'
+    feeFoot
   ].filter(keepLine).join('\n');
 
   return { enka: enka, danggeun: danggeun, blog: blog, sms: sms };
